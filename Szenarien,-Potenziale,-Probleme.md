@@ -10,3 +10,6 @@
 * Studienberatung
 * IT-Support
 * Aufnahmeverfahren
+
+# generelle Probleme, Herausforderungen
+* 
