@@ -12,4 +12,5 @@
 * Aufnahmeverfahren
 
 # generelle Probleme, Herausforderungen
-* 
+* Interoperabilität (Bot operiert auf mehreren Plattformen)
+* Seamlessness
