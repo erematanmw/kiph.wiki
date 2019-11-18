@@ -1,5 +1,10 @@
 # Didaktik
-* 
+* Motivation
+* Erinnerung
+  * Studierende werden an Termine, Abgaben etc. erinnert.
+* Interaktion
+* adaptive Lernpfade
+* Lernunterstützung, Tutoring
 
 # Organisation
 * Studienberatung
