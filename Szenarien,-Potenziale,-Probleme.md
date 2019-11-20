@@ -3,6 +3,8 @@
 * Erinnerung
   * Studierende werden an Termine, Abgaben etc. erinnert.
 * Interaktion
+* Sprachenlernen
+  * Beipiel: [https://www.magiclingua.com/](https://www.magiclingua.com/) (Sprachtraining mit einem Bot)
 * adaptive Lernpfade
 * Lernunterstützung, Tutoring
 
@@ -11,6 +13,7 @@
   * Beispiel: Chatbot "Hilfe-Heidi" auf [oncampus](https://www.oncampus.de/) - für Fragen in Bezug auf Studien und Kurse; auf Webseite eingebettet; mit [LiveChat](https://www.livechatinc.com/de/) realisiert
 * IT-Support
   * Beispiel: [Chatbot der Universität Wien](https://zid.univie.ac.at/chatbot/) - aktuell (11/2019) im Probebetrieb, für Fragen rund um die u:card; auf Webseite eingebettet (Klick auf Sprachblasen-Icon > Chatfenster öffnet sich)
+  * [Digitaler Assistent der UNI-IT/Universität Graz](https://it.uni-graz.at/de/digitaler-assistent/) - Beratung zur IT-Infrastruktur für Studierende der Uni Graz, Betaversion
 * Aufnahmeverfahren
 
 # generelle Probleme, Herausforderungen
