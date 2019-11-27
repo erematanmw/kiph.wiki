@@ -17,3 +17,6 @@
 # Abgrenzung, Systematisierung, Kategorisierung, Typologie
 * Funktionsraster (vgl. [Antworteure – Audience Response Systems](https://www.brandhofer.cc/antworteure/) von G. Brandhofer und E. Höfler)
 * geeignete Visualisierungsmöglichkeiten, um Grenzbereiche/Überlappungen/Verortungen etc. aufzeigen zu können?
+
+# verwandte Begriffe:
+* Automatisierung (als Zweck oder Einsatzszenario für Bots und Co.)
