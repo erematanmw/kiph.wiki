@@ -7,6 +7,7 @@
   * Beipiel: [https://www.magiclingua.com/](https://www.magiclingua.com/) (Sprachtraining mit einem Bot)
 * adaptive Lernpfade
 * Lernunterstützung, Tutoring
+* Evaluation mittels Bot anstelle einer Umfrage (vgl. Hubert.ai)
 
 # Organisation
 * Studienberatung
