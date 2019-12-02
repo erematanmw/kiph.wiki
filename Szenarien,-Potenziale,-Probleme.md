@@ -12,7 +12,7 @@
 # Organisation
 * Studienberatung
   * Beispiel: Chatbot "Hilfe-Heidi" auf [oncampus](https://www.oncampus.de/) - für Fragen in Bezug auf Studien und Kurse; auf Webseite eingebettet; mit [LiveChat](https://www.livechatinc.com/de/) realisiert
-  * Beispiel: "Leo" der Chatbot der [Universität Innsbruck](https://www.uibk.ac.at/studium/), beantwortet Fragen rund ums Studium
+  * Beispiel: "Leo", der Chatbot der [Universität Innsbruck](https://www.uibk.ac.at/studium/), beantwortet Fragen rund ums Studium
 * IT-Support
   * Beispiel: [Chatbot der Universität Wien](https://zid.univie.ac.at/chatbot/) - aktuell (11/2019) im Probebetrieb, für Fragen rund um die u:card; auf Webseite eingebettet (Klick auf Sprachblasen-Icon > Chatfenster öffnet sich)
   * [Digitaler Assistent der UNI-IT/Universität Graz](https://it.uni-graz.at/de/digitaler-assistent/) - Beratung zur IT-Infrastruktur für Studierende der Uni Graz, Betaversion
