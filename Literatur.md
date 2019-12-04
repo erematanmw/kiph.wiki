@@ -4,7 +4,7 @@
 
 ### Beiträge in Büchern
 
-N. Carstensen and M. Roedenbeck, "Chatbots in der Studienorientierung: Ein Projekt zur nachhaltigen Implementierung von digitalen Dialogsystemen in der Hochschule," in _Hochschulen in Zeiten der Digitalisierung_, T. Barton, C. Müller and C. Seel, Eds. Wiesbaden: Springer Vieweg, 2019, pp.27-40 [https://doi.org/10.1007/978-3-658-26618-9_3](https://doi.org/10.1007/978-3-658-26618-9_3)
+N. Carstensen and M. Roedenbeck, "Chatbots in der Studienorientierung: Ein Projekt zur nachhaltigen Implementierung von digitalen Dialogsystemen in der Hochschule," in _Hochschulen in Zeiten der Digitalisierung_, T. Barton, C. Müller and C. Seel, Eds. Wiesbaden: Springer Vieweg, 2019, pp.27-40 [doi.org/10.1007/978-3-658-26618-9_3](https://doi.org/10.1007/978-3-658-26618-9_3)
 
 ### Journal-Beiträge
 
