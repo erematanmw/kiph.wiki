@@ -3,7 +3,7 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
 # KI
 
 
-# Chatbots
+# Chatbot-Plattformen (SaaS)
 * https://flow.ai/
   * gestestet von MR
   * unterstützt 10 Sprachen (auch Deutsch - aber (noch) keine Templates auf Deutsch verfügbar)
@@ -11,7 +11,6 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
   * Man kann Gesprächsverläufe ("Flows") gestalten, "Intents" definieren (Listen von Schlüsselwörtern und Phrasen, die ein bestimmtes Verhalten hervorrufen sollen und deren "Verständnis" mit NLP unterstützt wird), "Entity Types" definieren (Begriffsklassen) und programmierbare "Actions" hinzufügen. Neben Analytics gibt es auch die Möglichkeit, erfolgte Konversationen anzusehen und (bei Bedarf) manuell einzugreifen.
   * unterstützt verschiedene Ausgabe-Plattformen ("Channels": Website, WhatsApp, FB Messenger, Telegram, RCS/Android, API und "Other")
   * Ersteindruck MR: sehr vielversprechend
-* https://hubot.github.com/
 * https://hubert.ai/
   * gestestet von MR
   * präsentiert sich als "The world's smartest feedback bot!"
@@ -22,6 +21,25 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
   * bietet unterschiedliche Chat-Templates (aktuell 3 recht einfache für den Education-Bereich; keine Gestaltungsmöglichkeit!), die Auswertung erfolgt mithilfe einer Textanalyse-Engine
   * individueller Link und QR-Code zur "Umfrage" wird zur Verfügung gestellt
   * Eindruck MR: sehr simpel, zu eingeschränkt (Sprache, vorgefertigter Gesprächsverlauf etc.)
+* Microsoft Bot Framework
+* Botpress
+* Chatfuel
+* Manychat
+* SAP Conversational AI https://cai.tools.sap/
+* https://dialogflow.com/
+* Microsoft Azure Bot Service https://azure.microsoft.com/en-us/services/bot-service/ / Bot Framework https://dev.botframework.com/
+* IBM Watson Assistant https://www.ibm.com/cloud/watson-assistant/
+
+# Chatbots zum Selbsthosten (Programmbibliotheken)
+* https://hubot.github.com/
+  * Node.js-basiert, wird durch Scripts (für "Fähigkeiten") und Adapters (für Kommunikationsplattformen/"Backends") erweitert
+* https://botkit.ai/
+  * "Botkit: Building Blocks for Building Bots" (https://botkit.ai/docs/v4/ [18.12.2019])
+  * "An open source developer tool for building chat bots, apps and custom integrations for major messaging platforms." (https://botkit.ai [18.12.2019])
+  * Each Botkit bot is actually a Node.js app, made up of the Botkit core library, a basic web server, and the application logic and plugins that combine to make your bot special. (https://botkit.ai/getstarted.html [18.12.2019])
+  * wurde 2018 von Microsoft aufgekauft, Teil des [Microsoft Bot Framework](https://dev.botframework.com/)
+  * bietet auch eine grafische Oberfläche an ("Botkit CMS")
+* Telegram Bots https://core.telegram.org/bots
 
 # Automatisierung
 * 
