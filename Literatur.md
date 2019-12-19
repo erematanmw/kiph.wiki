@@ -1,6 +1,6 @@
 ### Bücher
 
-
+Langer, Patrick. Entwicklung und Evaluierung eines Chatbots am Beispiel der Studienberatung der HAWHamburg, 2018 (Bachelor Thesis). http://edoc.sub.uni-hamburg.de/haw/volltexte/2018/4364/.
 
 ### Beiträge in Büchern
 
