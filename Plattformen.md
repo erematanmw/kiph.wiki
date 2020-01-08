@@ -41,5 +41,16 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
   * bietet auch eine grafische Oberfläche an ("Botkit CMS")
 * Telegram Bots https://core.telegram.org/bots
 
+# Chat-Plattformen (= Kanäle/Channels, wo Bots operieren)
+* Slack
+* Facebook Messenger
+* Telegram
+* Whatsapp
+ * Business App für Kleinunternehmen (https://www.whatsapp.com/business)
+ * Business API für mittlere und große Unternehmen (https://www.whatsapp.com/business/api; kommerziell, nicht ohne weiteres nutzbar)
+* MS Teams (Anleitung: https://docs.microsoft.com/en-us/microsoftteams/platform/bots/what-are-bots)
+* Alexa (Skills)
+* Webseite/Widget
+
 # Automatisierung
 * 
