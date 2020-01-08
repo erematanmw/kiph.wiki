@@ -48,14 +48,15 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
 * Whatsapp
  * Business App für Kleinunternehmen (https://www.whatsapp.com/business)
  * Business API für mittlere und große Unternehmen (https://www.whatsapp.com/business/api; kommerziell, nicht ohne weiteres nutzbar)
-* MS Teams (Anleitung: https://docs.microsoft.com/en-us/microsoftteams/platform/bots/what-are-bots)
-* Alexa (Skills)
+* MS Teams (Anleitung: https://docs.microsoft.com/en-us/microsoftteams/platform/bots/what-are-bots), bevorzugt mit MS Bot Framework
+* Alexa (Skills); Google Assistant (bevorzugt mit Dialogflow)
 * Webseite/Widget
 
 # Spracherkennung / NLP
 * Microsoft LUIS (Language Understanding): https://www.luis.ai/home
 * Amazon Lex (Service zur Erstellung von Konversationsschnittstellen für Sprache und Text): https://aws.amazon.com/de/lex/
 * https://wit.ai/ (open and extensible natural language platform for developers)
+* Dialogflow https://dialogflow.com/ (Google)
 
 # Automatisierung
 * 
