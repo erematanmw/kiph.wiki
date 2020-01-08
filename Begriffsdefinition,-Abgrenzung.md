@@ -11,9 +11,9 @@
   * etc.
 * Künstliche Intelligenz / Artificial Intelligence
   * Definition:
-  * Aspekte, die wesentlich für KI sind: Autonomie und Anpassungsfähigkeit(https://course.elementsofai.com/de/1/1)
+  * Aspekte, die wesentlich für KI sind: Autonomie und Anpassungsfähigkeit (https://course.elementsofai.com/de/1/1)
   * Autonomie: "Die Fähigkeit, ohne permanente Anleitung durch einen Nutzer Aufgaben in einem komplexen Umfeld auszuführen."
-* Anpassungsfähigkeit
+  * Anpassungsfähigkeit
 Die Fähigkeit, aus Erfahrungen zu lernen und dadurch die Leistung zu verbessern.
 * Machine Learning
   * Definition: 
