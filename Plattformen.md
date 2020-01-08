@@ -52,5 +52,10 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
 * Alexa (Skills)
 * Webseite/Widget
 
+# Spracherkennung / NLP
+* Microsoft LUIS (Language Understanding): https://www.luis.ai/home
+* Amazon Lex (Service zur Erstellung von Konversationsschnittstellen für Sprache und Text): https://aws.amazon.com/de/lex/
+* https://wit.ai/ (open and extensible natural language platform for developers)
+
 # Automatisierung
 * 
