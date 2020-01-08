@@ -17,7 +17,11 @@
   * Beispiel: [Chatbot der Universität Wien](https://zid.univie.ac.at/chatbot/) - aktuell (11/2019) im Probebetrieb, für Fragen rund um die u:card; auf Webseite eingebettet (Klick auf Sprachblasen-Icon > Chatfenster öffnet sich)
   * [Digitaler Assistent der UNI-IT/Universität Graz](https://it.uni-graz.at/de/digitaler-assistent/) - Beratung zur IT-Infrastruktur für Studierende der Uni Graz, Betaversion
 * Aufnahmeverfahren
-* Studienwahl
+* Studienwahl, Wahl der Hochschule
+  * myKlovr https://myklovr.com/
+* Campusinformation, Begleitung und Förderung im academic life cycle
+  * Ivy https://ivy.ai/
+  * AdmitHub https://www.admithub.com/
 * Digitale Assistenten für die Hochschule
   * [Charly - Der digitale Assistent](https://www.indib.it/hochschulen/charly-der-digitale-assistent/) - gibt Auskunft zu Kursen, Modulen, Studiengängen, Räumen und Personen; Anbindung an CAMPUSonline; Anmeldung zu Prüfungen, Leistungskontrolle. Angeboten von indibit GmbH (Bayreuth/DE), österreichische Kooperationspartner sind BMBWF, Uni Salzburg und TU Graz.
 
