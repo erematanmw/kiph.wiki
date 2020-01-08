@@ -25,3 +25,7 @@ Die Fähigkeit, aus Erfahrungen zu lernen und dadurch die Leistung zu verbessern
 
 # verwandte Begriffe:
 * Automatisierung (als Zweck oder Einsatzszenario für Bots und Co.)
+* Maschinelles Lernen
+* Data Science 
+* Deep Learning
+* Robotik
