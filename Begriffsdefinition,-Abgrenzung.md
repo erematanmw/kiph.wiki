@@ -21,6 +21,7 @@ Die Fähigkeit, aus Erfahrungen zu lernen und dadurch die Leistung zu verbessern
 # Abgrenzung, Systematisierung, Kategorisierung, Typologie
 * Funktionsraster (vgl. [Antworteure – Audience Response Systems](https://www.brandhofer.cc/antworteure/) von G. Brandhofer und E. Höfler)
 * geeignete Visualisierungsmöglichkeiten, um Grenzbereiche/Überlappungen/Verortungen etc. aufzeigen zu können?
+  * Euler-Diagramm (https://de.wikipedia.org/wiki/Mengendiagramm)
 
 # verwandte Begriffe:
 * Automatisierung (als Zweck oder Einsatzszenario für Bots und Co.)
