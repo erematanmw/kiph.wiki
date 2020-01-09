@@ -1,4 +1,4 @@
-# Willkommen im Wiki zum Projekt "Künstliche Interaktionspartner an Hochschulen" (KIPH). 
+# Willkommen im Wiki zum Projekt "Künstliche Interaktionspartner an Hochschulen" (KIPH).  
 
 ## Plattformen: 
 * github: [https://github.com/erematanmw/kiph](https://github.com/erematanmw/kiph)
