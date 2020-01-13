@@ -9,6 +9,7 @@
 * Lernunterstützung, Tutoring
 * Evaluation mittels Bot anstelle einer Umfrage (vgl. Hubert.ai)
 * Onboarding
+* Vermittlung/Vernetzung von Personen (Lehrende <> Lernende, Lernende <> Lernende, Gruppenbildung etc.)
 * Coaching
   * Reflexionsfragen
   * periodische Zusammenfassungen, Wiederholungen etc.
@@ -34,7 +35,11 @@
 # Bot-Einsatzszenarien nach formalen/technischen Gesichtspunkten gegliedert:
 * Information retrieval (eignet sich für strukturierte Informationshappen: Listen, FAQs, kurze Hypertexte, enzyklopädische Informationen usw.)
   * vgl. [Saracevic, Ebner & Ebner (2020)](https://github.com/erematanmw/kiph/wiki/Literatur#journal-beitr%C3%A4ge)
-* (Work-)Flows (Bestellungen, Anmeldung, Umfragen etc.)
+* (Work-)Flows
+ * Bestellungen (z. B. Literatur)
+ * Anmeldung (Prüfungen, Veranstaltungen etc.)
+ * Umfragen
+ * etc.
 * Smalltalk, Sozialisation (Employer Branding, Unterhaltung, Kundenakquise...)
 * Organisation und Selbstmanagement (Kalender, Erinnerung, To-do-Listen...)
 
