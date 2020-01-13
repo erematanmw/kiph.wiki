@@ -2,6 +2,8 @@
 
 Langer, Patrick. Entwicklung und Evaluierung eines Chatbots am Beispiel der Studienberatung der HAWHamburg, 2018 (Bachelor Thesis). http://edoc.sub.uni-hamburg.de/haw/volltexte/2018/4364/.
 
+Hahn, Richard. Mit Chatbots Zum Invisible LMS, 2019 (Master-Thesis, Donau-Universität Krems, eEducation). https://permalink.obvsg.at/duk/YC00348648.
+
 ### Beiträge in Büchern
 
 N. Carstensen and M. Roedenbeck, "Chatbots in der Studienorientierung: Ein Projekt zur nachhaltigen Implementierung von digitalen Dialogsystemen in der Hochschule," in _Hochschulen in Zeiten der Digitalisierung_, T. Barton, C. Müller and C. Seel, Eds. Wiesbaden: Springer Vieweg, 2019, pp.27-40 [doi.org/10.1007/978-3-658-26618-9_3](https://doi.org/10.1007/978-3-658-26618-9_3)
