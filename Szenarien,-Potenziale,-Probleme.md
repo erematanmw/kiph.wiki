@@ -1,4 +1,4 @@
-# Didaktik 
+# Didaktik
 * Motivation
 * Erinnerung
   * Studierende werden an Termine, Abgaben etc. erinnert.
