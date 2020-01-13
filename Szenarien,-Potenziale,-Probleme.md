@@ -40,13 +40,14 @@
 
 # Vorteile, Potenziale
 * simulierte menschliche Interaktion, persönliche Ansprache (menschliches Bedürfnis)
-* 
+* in Alltags-Kommunikationskanäle integriert (keine gesonderte Plattform)
 
 # generelle Probleme, Herausforderungen
 * Interoperabilität (Bot operiert auf mehreren Plattformen)
 * Seamlessness
 * Daten, Tracking, Userprofile, Datenschutz
 * Entmündigung, Erziehung zur Unmündigkeit durch digitale Assistenten?
+* Abhängigkeit von Anbietern
 * Transparenz
   * Gibt sich ein Bot als solcher zu erkennen?
   * [Botometer](https://botometer.iuni.iu.edu/#!/) (ehemals BotOrNot): prüft Twitter-Accounts, ob sie Bots sind oder nicht
