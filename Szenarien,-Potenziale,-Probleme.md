@@ -29,6 +29,13 @@
 * Digitale Assistenten für die Hochschule
   * [Charly - Der digitale Assistent](https://www.indib.it/hochschulen/charly-der-digitale-assistent/) - gibt Auskunft zu Kursen, Modulen, Studiengängen, Räumen und Personen; Anbindung an CAMPUSonline; Anmeldung zu Prüfungen, Leistungskontrolle. Angeboten von indibit GmbH (Bayreuth/DE), österreichische Kooperationspartner sind BMBWF, Uni Salzburg und TU Graz.
 
+Bot-Einsatzszenarien nach formalen/technischen Gesichtspunkten gegliedert:
+* Information retrieval (eignet sich für strukturierte Informationshappen: Listen, FAQs, kurze Hypertexte, enzyklopädische Informationen usw.)
+  * vgl. [Saracevic, Ebner & Ebner (2020)](https://github.com/erematanmw/kiph/wiki/Literatur#journal-beitr%C3%A4ge)
+* (Work-)Flows (Bestellungen, Anmeldung, Umfragen etc.)
+* Smalltalk, Sozialisation (Employer Branding, Unterhaltung, Kundenakquise...)
+* Organisation und Selbstmanagement (Kalender, Erinnerung, To-do-Listen...)
+
 # Vorteile, Potenziale
 * simulierte menschliche Interaktion, persönliche Ansprache (menschliches Bedürfnis)
 * 
