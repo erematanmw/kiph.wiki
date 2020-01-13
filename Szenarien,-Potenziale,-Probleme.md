@@ -8,6 +8,10 @@
 * adaptive Lernpfade
 * Lernunterstützung, Tutoring
 * Evaluation mittels Bot anstelle einer Umfrage (vgl. Hubert.ai)
+* Onboarding
+* Coaching
+  * Reflexionsfragen
+  * periodische Zusammenfassungen, Wiederholungen etc.
 
 # Organisation
 * Studienberatung
@@ -24,6 +28,10 @@
   * AdmitHub https://www.admithub.com/
 * Digitale Assistenten für die Hochschule
   * [Charly - Der digitale Assistent](https://www.indib.it/hochschulen/charly-der-digitale-assistent/) - gibt Auskunft zu Kursen, Modulen, Studiengängen, Räumen und Personen; Anbindung an CAMPUSonline; Anmeldung zu Prüfungen, Leistungskontrolle. Angeboten von indibit GmbH (Bayreuth/DE), österreichische Kooperationspartner sind BMBWF, Uni Salzburg und TU Graz.
+
+# Vorteile, Potenziale
+* simulierte menschliche Interaktion, persönliche Ansprache (menschliches Bedürfnis)
+* 
 
 # generelle Probleme, Herausforderungen
 * Interoperabilität (Bot operiert auf mehreren Plattformen)
