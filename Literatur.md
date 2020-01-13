@@ -12,4 +12,6 @@ N. Carstensen and M. Roedenbeck, "Chatbots in der Studienorientierung: Ein Proje
 
 Zawacki-Richter, O., Marín, V.I., Bond, M. et al. Systematic review of research on artificial intelligence applications in higher education – where are the educators?. Int J Educ Technol High Educ 16, 39 (2019) [doi:10.1186/s41239-019-0171-0](https://doi.org/10.1186/s41239-019-0171-0)
 
+Saracevic, M., Ebner, M., and Ebner, M. (2020). Potential of Bots for Encyclopedia. IPSI BgD Transactions on Internet Research (TIR), 16(1). http://ipsitransactions.org/journals/papers/tir/2020jan/p8.pdf
+
 ### Konferenzbeiträge
