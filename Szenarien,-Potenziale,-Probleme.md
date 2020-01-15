@@ -15,6 +15,7 @@
   * periodische Zusammenfassungen, Wiederholungen etc.
 * Bot für "Learning in the Workflow"; Bot als unsichtbares oder sprechendes Lern- bzw. Wissensmanagementsystem
   * "Otto" von Learning Pool https://learningpool.com/learning-pool-launches-lds-first-virtual-learning-assistant/
+  * Bot als Ergänzung von Lernmanagementsystem(en) und Learning Record Store(s) im Sinne eines modernen EPSS (elektronisches Performance Support System); vgl. [Hahn 2019, S. 88ff.](https://github.com/erematanmw/kiph/wiki/Literatur#b%C3%BCcher)
 
 # Organisation
 * Studienberatung
