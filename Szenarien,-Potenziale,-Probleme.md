@@ -1,14 +1,15 @@
 # Didaktik 
 * Motivation
+  * ggf. in Kombination mit Learning Analytics (Tracking des Lernfortschritts, Lob, Wettbewerb/Vergleich mit anderen Lernenden etc.)
 * Erinnerung
-  * Studierende werden an Termine, Abgaben etc. erinnert.
+  * Studierende werden an Termine, Abgaben, geplante Aktivitäten etc. erinnert.
 * Interaktion
 * Sprachenlernen
   * Beipiel: [https://www.magiclingua.com/](https://www.magiclingua.com/) (Sprachtraining mit einem Bot)
 * adaptive Lernpfade
 * Lernunterstützung, Tutoring
 * Evaluation mittels Bot anstelle einer Umfrage (vgl. Hubert.ai)
-* Onboarding
+* Onboarding, Orientierung
 * Vermittlung/Vernetzung von Personen (Lehrende <> Lernende, Lernende <> Lernende, Gruppenbildung etc.)
 * Coaching
   * Reflexionsfragen
@@ -59,3 +60,4 @@
   * [Botometer](https://botometer.iuni.iu.edu/#!/) (ehemals BotOrNot): prüft Twitter-Accounts, ob sie Bots sind oder nicht
 * Gewöhnungseffekt: Vielleicht sind Bots und Co. nicht mehr interessant, wenn sie einmal etabliert sind?
 * Ethik
+* "richtige" Erwartungshaltung gegenüber Chatbots: echte (wenn auch künstliche) Persönlichkeit oder nur einfaches Werkzeug mit beschränkter Interaktion (aufgeklärte Haltung)? vgl. [Lloyd 2016](https://medium.com/@alexislloyd/mechanomorphs-and-the-politeness-of-machines-be69fd1c7d6b), [Soelzer 2016](https://blog.howdy.ai/where-many-bots-will-fail-68ae163e2473)
