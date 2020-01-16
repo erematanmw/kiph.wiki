@@ -29,6 +29,10 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
 * https://dialogflow.com/
 * Microsoft Azure Bot Service https://azure.microsoft.com/en-us/services/bot-service/ / Bot Framework https://dev.botframework.com/
 * IBM Watson Assistant https://www.ibm.com/cloud/watson-assistant/
+* Ada https://www.ada.support/
+  * Schwerpunkt auf kommerziellen Kundenservice (customer experience)
+  * Demo nur auf Nachfrage
+
 
 # Chatbots zum Selbsthosten (Programmbibliotheken)
 * https://hubot.github.com/
@@ -40,6 +44,12 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
   * wurde 2018 von Microsoft aufgekauft, Teil des [Microsoft Bot Framework](https://dev.botframework.com/)
   * bietet auch eine grafische Oberfläche an ("Botkit CMS")
 * Telegram Bots https://core.telegram.org/bots
+* Rasa
+  * [Open Source](https://github.com/RasaHQ)
+  * "Rasa Open Source is a framework for natural language understanding, dialogue management, and integrations. Rasa X is a free toolset used to improve contextual assistants built using Rasa Open Source. Together, they include all the features to create great text- and voice-based assistants and chatbots."
+  * besteht aus zwei Komponenten: NLU ("Rasa NLU is an open-source natural language processing tool for intent classification, response retrieval and entity extraction in chatbots.") und Core (Dialogue Engine)
+  * kann on Premises oder in der Cloud gehostet werden
+  * [Dokumentation](https://rasa.com/docs/), [YouTube-Anleitungen](https://www.youtube.com/channel/UCJ0V6493mLvqdiVwOKWBODQ) und [Forum](https://forum.rasa.com/) verfügbar
 
 # Chat-Plattformen (= Kanäle/Channels, wo Bots operieren)
 * Slack
@@ -52,7 +62,7 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
 * Alexa (Skills); Google Assistant (bevorzugt mit Dialogflow)
 * Webseite/Widget
 
-# Spracherkennung / NLP
+# Spracherkennung / NLP (Natural Language Processor/Processing), NLU (Understanding)
 * Microsoft LUIS (Language Understanding): https://www.luis.ai/home
 * Amazon Lex (Service zur Erstellung von Konversationsschnittstellen für Sprache und Text): https://aws.amazon.com/de/lex/
 * https://wit.ai/ (open and extensible natural language platform for developers)
