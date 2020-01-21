@@ -21,6 +21,15 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
   * bietet unterschiedliche Chat-Templates (aktuell 3 recht einfache für den Education-Bereich; keine Gestaltungsmöglichkeit!), die Auswertung erfolgt mithilfe einer Textanalyse-Engine
   * individueller Link und QR-Code zur "Umfrage" wird zur Verfügung gestellt
   * Eindruck MR: sehr simpel, zu eingeschränkt (Sprache, vorgefertigter Gesprächsverlauf etc.)
+* Pandorabots https://home.pandorabots.com
+  * gestestet von MR
+  * kostenlos zu testen (Sandbox); weitere Features (API Access, Chat Widget and Landing Page, 3rd Party Channels etc.) sind kostenpflichtig
+  * präsentiert sich als die "leading conversational AI platform"; zeichnet auch für den relativ bekannten [Mitsuku-Chatbot](https://www.pandorabots.com/mitsuku/) verantwortlich
+  * verarbeitet sowohl Texteingabe als auch gesprochene Sprache; unterstützt mehrere Sprachen
+  * wird mittels AIML-Files (Artificial Intelligence Markup Language) oder visuellem Editor (Intents Tree und Chat Design) befüllt/bearbeitet; kostenlose Bibliotheken zum Weiterverwenden auf Github verfügbar (z. B. [Rosie](https://github.com/pandorabots/rosie)) oder mittels TSV-Datei importierbar 
+  * kostenloser [Udemy-Kurs](https://www.udemy.com/course/artificial-intelligence-markup-language/) als Einstieg in AIML
+  * Github-Integration für Versionierung und Kollaboration an AIML-Files
+  * Eindruck MR: scheint recht solide, sympathischer Ansatz (AIML), visueller Editor ist etwas hakelig
 * Microsoft Bot Framework
 * Botpress
 * Chatfuel
@@ -32,7 +41,6 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
 * Ada https://www.ada.support/
   * Schwerpunkt auf kommerziellen Kundenservice (customer experience)
   * Demo nur auf Nachfrage
-
 
 # Chatbots zum Selbsthosten (Programmbibliotheken)
 * https://hubot.github.com/
