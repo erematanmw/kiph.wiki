@@ -31,6 +31,12 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
   * Github-Integration für Versionierung und Kollaboration an AIML-Files
   * Eindruck MR: scheint recht solide, sympathischer Ansatz (AIML), visueller Editor ist etwas hakelig
 * Microsoft Bot Framework
+* Microsoft QnA Maker https://www.qnamaker.ai
+  * getestet von MR
+  * erstellt aus unterschiedlichen Ressourcen (aus URLs, pdf- und docx-Dateien mittels automatischer Extraktion oder aus tsv- oder xlsx-Dateien) oder mittels Frage-Antwort-Paaren im Web-Editor einen einfachen Bot
+  * bietet zusätzlich umfangreiche Smalltalk-Bibliotheken in verschiedenen Sprachen
+  * bietet eine Testmöglichkeit und einfache Veröffentlichung (als Bot-Service) am Microsoft-Azure-Portal
+  * Eindruck MR: funktioniert sehr gut, sehr einfach gehalten im Vergleich zum recht komplexen Microsoft Bot Service
 * Botpress
 * Chatfuel
 * Manychat
