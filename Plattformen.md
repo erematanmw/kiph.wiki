@@ -30,7 +30,6 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
   * kostenloser [Udemy-Kurs](https://www.udemy.com/course/artificial-intelligence-markup-language/) als Einstieg in AIML
   * Github-Integration für Versionierung und Kollaboration an AIML-Files
   * Eindruck MR: scheint recht solide, sympathischer Ansatz (AIML), visueller Editor ist etwas hakelig
-* Microsoft Bot Framework
 * Microsoft QnA Maker https://www.qnamaker.ai
   * getestet von MR
   * erstellt aus unterschiedlichen Ressourcen (aus URLs, pdf- und docx-Dateien mittels automatischer Extraktion oder aus tsv- oder xlsx-Dateien) oder mittels Frage-Antwort-Paaren im Web-Editor einen einfachen Bot
@@ -42,7 +41,10 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
 * Manychat
 * SAP Conversational AI https://cai.tools.sap/
 * https://dialogflow.com/
-* Microsoft Azure Bot Service https://azure.microsoft.com/en-us/services/bot-service/ / Bot Framework https://dev.botframework.com/
+* Microsoft [Azure Bot Service](https://azure.microsoft.com/de-de/services/bot-service/) und [Bot Framework](https://dev.botframework.com/)
+  * Framework und Tools für die Bot-Erstellung (SDK); die Bots können auf dem [Azure-Portal](https://portal.azure.com/#home) gehostet werden (Bot Service)
+  * umfangreiches "Ökosystem" (siehe https://github.com/microsoft/botframework-sdk#bot-framework-ecosystem) mit Komponenten, die miteinander kombiniert werden können; Bots können direkt im Azure-Portal oder mithilfe von frei verfügbaren C#-/JavaScript-/Python-Vorlagen erstellt werden
+  * gut dokumentiert (https://docs.microsoft.com/de-de/azure/bot-service/?view=azure-bot-service-4.0)
 * IBM Watson Assistant https://www.ibm.com/cloud/watson-assistant/
 * Ada https://www.ada.support/
   * Schwerpunkt auf kommerziellen Kundenservice (customer experience)
