@@ -36,7 +36,6 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
   * bietet zusätzlich umfangreiche Smalltalk-Bibliotheken in verschiedenen Sprachen
   * bietet eine Testmöglichkeit und einfache Veröffentlichung (als Bot-Service) am Microsoft-Azure-Portal
   * Eindruck MR: funktioniert sehr gut, sehr einfach gehalten im Vergleich zum recht komplexen Microsoft Bot Service
-* Botpress
 * Chatfuel
 * Manychat
 * SAP Conversational AI https://cai.tools.sap/
@@ -59,6 +58,18 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
   * Each Botkit bot is actually a Node.js app, made up of the Botkit core library, a basic web server, and the application logic and plugins that combine to make your bot special. (https://botkit.ai/getstarted.html [18.12.2019])
   * wurde 2018 von Microsoft aufgekauft, Teil des [Microsoft Bot Framework](https://dev.botframework.com/)
   * bietet auch eine grafische Oberfläche an ("Botkit CMS")
+* Botpress https://botpress.com/
+  * "Botpress is a flexible, fully on-prem chatbot platform for enterprises to automate conversations & workflows."
+  * vor kurzem (bis 01/2020) lag die Betonung noch auf Open Source (https://botpress.io/), nun auf Enterprise Services; Grundidee: eine Art Wordpress für Bots (siehe Summary unter https://botpress.com/learn/how-to)
+  * populärste Open-Source-Bot-Plattform (https://github.com/botpress/botpress)
+  * Komplettpaket (keine externen Abhängigkeiten); kann lokal (Windows, MacOS, Linux), on premises oder in der Cloud gehostet werden, Basis-Version (Community Plan/Edition) kostenfrei erhältlich, Pro Edition mit weiteren Features gegen Bezahlung (Rollen, Branding, Support etc.; später auch Hosting geplant)
+  * enthält NLU-Engine (mit Unterstützung von über 20 Sprachen), Admin-Dashboard zur Verwaltung bzw. "Studio" zum Trainieren und Testen des Bots, grafischen Flow-Editor, Chat-Emulator(en), Unterstützung verschiedener Chat-Plattformen/Channels
+  * Weitere Module sind verfügbar bzw. können selbst entwickelt werden
+* ChatterBot https://chatterbot.readthedocs.io/en/stable/index.html, https://github.com/gunthercox/ChatterBot
+  * Beispiel für eine Python-Bot-Bibliothek
+  * "ChatterBot is a machine-learning based conversational dialog engine build in Python which makes it possible to generate responses based on collections of known conversations."
+  * Sprachunabhängig, Machine-Learning-basiert
+  * startet völlig untrainiert, kann aber mit bestehenden Korpora trainiert werden (chatterbot-corpus package)
 * Telegram Bots https://core.telegram.org/bots
 * Rasa
   * [Open Source](https://github.com/RasaHQ)
