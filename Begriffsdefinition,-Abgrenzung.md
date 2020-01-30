@@ -18,9 +18,9 @@ Die Fähigkeit, aus Erfahrungen zu lernen und dadurch die Leistung zu verbessern
 * Machine Learning
   * Definition: 
 * Intent, Entity, Kontext, Sentiment
-  * sind "Inhalte" bzw. Elemente natürlicher Äußerungen, die von einem Bot/Agent extrahiert und klassifiziert werden (z. B. mit Machine-Learning-Technologien). Bots/Agents müssen trainiert werden, um diese Elemente zuverlässig erkennen zu können (der Grad an Zuverlässigkeit ist mitunter einsehbar).
+  * sind "Inhalte" bzw. Elemente natürlicher Äußerungen, die von einem Bot/Agent extrahiert und klassifiziert werden (z. B. aus verschiedenen Phrasen mittels Machine-Learning-Technologien). Bots/Agents müssen trainiert werden, um diese Elemente zuverlässig erkennen zu können (der Grad an Zuverlässigkeit ist mitunter einsehbar).
   * Intent: Absicht des Nutzers, die hinter einer Äußerung steht; z. B. einen Flug buchen
-  * Entity: Gegenstände bzw. Parameter von Intents; werden zu Entitätstypen zusammengefasst; z. B. Destination eines Fluges
+  * Entity: konkrete Gegenstände bzw. Parameter oder Details von Intents; werden zu Entitätstypen zusammengefasst; z. B. Destination eines Fluges. Es gibt verschiedene Arten von Entitäten: z. B. allgemeine bzw. systembezogene (Datum, Zeit), eigens programmierte (z. B. Liste von Services eines Unternehmens) und nutzerspezifische (Name, Kontonummer etc.), die aus externen Datenquellen abgerufen werden können.
   * Kontext: Kontext für die angemessene Zuordnung von Intents bzw. für die Verarbeitung/Steuerung von Unterhaltungen. Bots, die kontextsensitiv reagieren, erscheinen tendenziell intelligenter.
   * Sentiment: subjektive Stimmung/Haltung/Meinung des Nutzers
 
