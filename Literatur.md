@@ -9,7 +9,7 @@ Hahn, Richard. Mit Chatbots Zum Invisible LMS, 2019 (Master-Thesis, Donau-Univer
 N. Carstensen and M. Roedenbeck, "Chatbots in der Studienorientierung: Ein Projekt zur nachhaltigen Implementierung von digitalen Dialogsystemen in der Hochschule," in _Hochschulen in Zeiten der Digitalisierung_, T. Barton, C. Müller and C. Seel, Eds. Wiesbaden: Springer Vieweg, 2019, pp.27-40 [doi.org/10.1007/978-3-658-26618-9_3](https://doi.org/10.1007/978-3-658-26618-9_3)
 
 Tobias Schmohl, Josef Löffl, Guido Falkemeier: "Künstliche Intelligenz in der Hochschullehre," in Lehrexperimente der
-Hochschulbildung. Didaktische Innovationen aus den Fachdisziplinen 2., vollständig überarbeitete und erweiterte Auflage, Tobias Schmohl, Dennis Schäffer (Hg.), wbv Media GmbH & Co. KG, Bielefeld, 2019, S. 117-122. https://www.wbv.de/openaccess/themenbereiche/hochschule-und wissenschaft/shop/detail/name/_/0/1/6004751w/facet/6004751w///////nb/0/category/1151.html&pk_campaign=Newsletter&pk_kwd=5286 
+Hochschulbildung. Didaktische Innovationen aus den Fachdisziplinen 2., vollständig überarbeitete und erweiterte Auflage, Tobias Schmohl, Dennis Schäffer (Hg.), wbv Media GmbH & Co. KG, Bielefeld, 2019, S. 117-122. https://www.wbv.de/openaccess/themenbereiche/hochschule-und-wissenschaft/shop/detail/name/_/0/1/6004751w/facet/6004751w///////nb/0/category/1151.html?&pk_campaign=Newsletter&pk_kwd=5286 
 
 ### Journal-Beiträge
 
