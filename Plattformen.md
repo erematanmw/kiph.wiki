@@ -36,8 +36,14 @@ Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgeb
   * bietet zusätzlich umfangreiche Smalltalk-Bibliotheken in verschiedenen Sprachen
   * bietet eine Testmöglichkeit und einfache Veröffentlichung (als Bot-Service) am Microsoft-Azure-Portal
   * Eindruck MR: funktioniert sehr gut, sehr einfach gehalten im Vergleich zum recht komplexen Microsoft Bot Service
-* Chatfuel
-* Manychat
+* Chatfuel https://chatfuel.com/
+  * ausschließlich für Facebook Messenger; Login für Chatfuel nur mit Facebook-Account möglich, benötigt eine Facebook-Page
+  * Chat mit Chatfuel-Bots benötigen ebenfalls einen Facebook-Account (Messenger)
+  * Anleitung und Hilfestellung: [Udemy-Kurs](https://www.udemy.com/course/chatfuel-complete-guide-messenger-bots/), [Dokumentation](https://docs.chatfuel.com/en/), YouTube-Channel, Blog und Facebook-Gruppe
+  * recht intuitiv aufgebaut - Bots werden in Form von Blöcken ("Automations") mit verschiedenen Elementen (Text, Bild/Gallery, Audio, Video) zusammengestellt, weitere Elemente (Verarbeitung von User-Daten, Daten-Export/-Import, Such-Plugins etc.) und vordefinierte Flows bzw. komplette Bot-Templates sind verfügbar.
+  * Texteingaben der NutzerInnen können mittels "AI" erkannt werden; diese muss mittels Regeln trainiert werden.
+  * Weitere Funktionen: menschlicher Live-Chat-Einstieg, Analytics, mit speziellen Attributen versehbare Nutzerlisten, Akquise neuer NutzerInnen durch Webseitenintegration und "Re-Engagement"-Maßnahmen (Messages versenden)
+* ManyChat
 * SAP Conversational AI https://cai.tools.sap/
 * https://dialogflow.com/
 * Microsoft [Azure Bot Service](https://azure.microsoft.com/de-de/services/bot-service/) und [Bot Framework](https://dev.botframework.com/)
