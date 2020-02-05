@@ -7,7 +7,9 @@
 * Sprachenlernen
   * Beipiel: [https://www.magiclingua.com/](https://www.magiclingua.com/) (Sprachtraining mit einem Bot)
 * adaptive Lernpfade
-* Lernunterstützung, Tutoring
+* Lernunterstützung
+  * z. B. "Lehrgespräch": wöchentliches Nacharbeiten des Lernstoffs einer Vorlesung; Chatbot lässt sich die Kernaussagen der vergangenen Vorlesung erläutern, stellt nur, beantwortet aber keine Fragen, geht auf die Antworten der Nutzer ein; https://www.hochschule-ruhr-west.de/news/datensaetze-presse/2020/delina-2020-virtuelles-lehrgespraech/
+* Tutoring
 * Evaluation mittels Bot anstelle einer Umfrage (vgl. Hubert.ai)
 * Onboarding, Orientierung
 * Vermittlung/Vernetzung von Personen (Lehrende <> Lernende, Lernende <> Lernende, Gruppenbildung etc.)
