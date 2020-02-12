@@ -19,6 +19,7 @@ Uni Graz, ZDLL-Büro
 * Systematisierung der Bot-Lösungen (Ansätze/Versuch)
   * Kategorisierung
   * Idee: Raster erstellen wie z. B. [Brandhofer/Höfler: Antworteure](https://docs.google.com/spreadsheets/d/1BEohAPkXWeAlNOpOEbbdKzTMIF_ILX2mNPwJswbGGm0/edit#gid=0)?
+* Verwandte Projekte (Digitalisierungsausschreibung)
 
 ## Juli 2020: Abschlusstreffen und Präsentation der Ergebnisse
 ###  Agenda
