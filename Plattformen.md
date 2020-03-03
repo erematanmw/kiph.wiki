@@ -1,105 +1,115 @@
-Funktionen: Sprachen, Kollaboration, Kosten, Serverstandort, unterstützte Umgebung (Facebook Messenger, Twitter, Homepage, App)
-
 # KI
 
-
 # Chatbot-Plattformen (SaaS)
-* https://flow.ai/
-  * gestestet von MR
-  * unterstützt 10 Sprachen (auch Deutsch - aber (noch) keine Templates auf Deutsch verfügbar)
-  * Freemium; freie Version ist auf 50 Sessions monatlich beschränkt, mit Flow.ai-Branding versehen und ermöglicht keine Kollaboration, keinen Export und Import.
-  * Man kann Gesprächsverläufe ("Flows") gestalten, "Intents" definieren (Listen von Schlüsselwörtern und Phrasen, die ein bestimmtes Verhalten hervorrufen sollen und deren "Verständnis" mit NLP unterstützt wird), "Entity Types" definieren (Begriffsklassen) und programmierbare "Actions" hinzufügen. Neben Analytics gibt es auch die Möglichkeit, erfolgte Konversationen anzusehen und (bei Bedarf) manuell einzugreifen.
-  * unterstützt verschiedene Ausgabe-Plattformen ("Channels": Website, WhatsApp, FB Messenger, Telegram, RCS/Android, API und "Other")
-  * Ersteindruck MR: sehr vielversprechend
-* https://hubert.ai/
-  * gestestet von MR
-  * präsentiert sich als "The world's smartest feedback bot!"
-  * Chatbot als Ersatz für Umfragen (für die Bereiche Customer Experience, Human Resources sowie Education & Teaching)
-  * Kostenpflichtig, Gratis-Test mit 50  (14 Tage?)
-  * Schwedisches Produkt; unterstützte Sprachen: Englisch, Schwedisch, Deutsch (in Entwicklung)
-  * Chat erfolgt im Browserfenster (nur Textchat)
-  * bietet unterschiedliche Chat-Templates (aktuell 3 recht einfache für den Education-Bereich; keine Gestaltungsmöglichkeit!), die Auswertung erfolgt mithilfe einer Textanalyse-Engine
-  * individueller Link und QR-Code zur "Umfrage" wird zur Verfügung gestellt
-  * Eindruck MR: sehr simpel, zu eingeschränkt (Sprache, vorgefertigter Gesprächsverlauf etc.)
-* Pandorabots https://home.pandorabots.com
-  * gestestet von MR
-  * kostenlos zu testen (Sandbox); weitere Features (API Access, Chat Widget and Landing Page, 3rd Party Channels etc.) sind kostenpflichtig
-  * präsentiert sich als die "leading conversational AI platform"; zeichnet auch für den relativ bekannten [Mitsuku-Chatbot](https://www.pandorabots.com/mitsuku/) verantwortlich
-  * verarbeitet sowohl Texteingabe als auch gesprochene Sprache; unterstützt mehrere Sprachen
-  * wird mittels AIML-Files (Artificial Intelligence Markup Language) oder visuellem Editor (Intents Tree und Chat Design) befüllt/bearbeitet; kostenlose Bibliotheken zum Weiterverwenden auf Github verfügbar (z. B. [Rosie](https://github.com/pandorabots/rosie)) oder mittels TSV-Datei importierbar 
-  * kostenloser [Udemy-Kurs](https://www.udemy.com/course/artificial-intelligence-markup-language/) als Einstieg in AIML
-  * Github-Integration für Versionierung und Kollaboration an AIML-Files
-  * Eindruck MR: scheint recht solide, sympathischer Ansatz (AIML), visueller Editor ist etwas hakelig
-* Microsoft QnA Maker https://www.qnamaker.ai
-  * getestet von MR
-  * erstellt aus unterschiedlichen Ressourcen (aus URLs, pdf- und docx-Dateien mittels automatischer Extraktion oder aus tsv- oder xlsx-Dateien) oder mittels Frage-Antwort-Paaren im Web-Editor einen einfachen Bot
-  * bietet zusätzlich umfangreiche Smalltalk-Bibliotheken in verschiedenen Sprachen
-  * bietet eine Testmöglichkeit und einfache Veröffentlichung (als Bot-Service) am Microsoft-Azure-Portal
-  * Eindruck MR: funktioniert sehr gut, sehr einfach gehalten im Vergleich zum recht komplexen Microsoft Bot Service
-* Chatfuel https://chatfuel.com/
-  * ausschließlich für Facebook Messenger; Login für Chatfuel nur mit Facebook-Account möglich, benötigt eine Facebook-Page
-  * Chat mit Chatfuel-Bots benötigen ebenfalls einen Facebook-Account (Messenger)
-  * Anleitung und Hilfestellung: [Udemy-Kurs](https://www.udemy.com/course/chatfuel-complete-guide-messenger-bots/), [Dokumentation](https://docs.chatfuel.com/en/), YouTube-Channel, Blog und Facebook-Gruppe
-  * recht intuitiv aufgebaut - Bots werden in Form von Blöcken ("Automations") mit verschiedenen Elementen (Text, Bild/Gallery, Audio, Video) zusammengestellt, weitere Elemente (Verarbeitung von User-Daten, Daten-Export/-Import, Such-Plugins etc.) und vordefinierte Flows bzw. komplette Bot-Templates sind verfügbar.
-  * Texteingaben der NutzerInnen können mittels "AI" erkannt werden; diese muss mittels Regeln trainiert werden.
-  * Weitere Funktionen: menschlicher Live-Chat-Einstieg, Analytics, mit speziellen Attributen versehbare Nutzerlisten, Akquise neuer NutzerInnen durch Webseitenintegration und "Re-Engagement"-Maßnahmen (Messages versenden)
-* ManyChat
-* SAP Conversational AI https://cai.tools.sap/
-* https://dialogflow.com/
-* Microsoft [Azure Bot Service](https://azure.microsoft.com/de-de/services/bot-service/) und [Bot Framework](https://dev.botframework.com/)
-  * Framework und Tools für die Bot-Erstellung (SDK); die Bots können auf dem [Azure-Portal](https://portal.azure.com/#home) gehostet werden (Bot Service)
-  * umfangreiches "Ökosystem" (siehe https://github.com/microsoft/botframework-sdk#bot-framework-ecosystem) mit Komponenten, die miteinander kombiniert werden können; Bots können direkt im Azure-Portal oder mithilfe von frei verfügbaren C#-/JavaScript-/Python-Vorlagen erstellt werden
-  * gut dokumentiert (https://docs.microsoft.com/de-de/azure/bot-service/?view=azure-bot-service-4.0)
-* IBM Watson Assistant https://www.ibm.com/cloud/watson-assistant/
-* Ada https://www.ada.support/
-  * Schwerpunkt auf kommerziellen Kundenservice (customer experience)
-  * Demo nur auf Nachfrage
+### Flow.ai https://flow.ai/
+* gestestet von MR
+* unterstützt 10 Sprachen (auch Deutsch - aber (noch) keine Templates auf Deutsch verfügbar)
+* Freemium; freie Version ist auf 50 Sessions monatlich beschränkt, mit Flow.ai-Branding versehen und ermöglicht keine Kollaboration, keinen Export und Import.
+* Man kann Gesprächsverläufe ("Flows") gestalten, "Intents" definieren (Listen von Schlüsselwörtern und Phrasen, die ein bestimmtes Verhalten hervorrufen sollen und deren "Verständnis" mit NLP unterstützt wird), "Entity Types" definieren (Begriffsklassen) und programmierbare "Actions" hinzufügen. Neben Analytics gibt es auch die Möglichkeit, erfolgte Konversationen anzusehen und (bei Bedarf) manuell einzugreifen.
+* unterstützt verschiedene Ausgabe-Plattformen ("Channels": Website, WhatsApp, FB Messenger, Telegram, RCS/Android, API und "Other")
+* Ersteindruck MR: sehr vielversprechend
+### Hubert https://hubert.ai/
+* gestestet von MR
+* präsentiert sich als "The world's smartest feedback bot!"
+* Chatbot als Ersatz für Umfragen (für die Bereiche Customer Experience, Human Resources sowie Education & Teaching)
+* Kostenpflichtig, Gratis-Test mit 50  (14 Tage?)
+* Schwedisches Produkt; unterstützte Sprachen: Englisch, Schwedisch, Deutsch (in Entwicklung)
+* Chat erfolgt im Browserfenster (nur Textchat)
+* bietet unterschiedliche Chat-Templates (aktuell 3 recht einfache für den Education-Bereich; keine Gestaltungsmöglichkeit!), die Auswertung erfolgt mithilfe einer Textanalyse-Engine
+* individueller Link und QR-Code zur "Umfrage" wird zur Verfügung gestellt
+* Eindruck MR: sehr simpel, zu eingeschränkt (Sprache, vorgefertigter Gesprächsverlauf etc.)
+### Pandorabots https://home.pandorabots.com
+* gestestet von MR
+* kostenlos zu testen (Sandbox); weitere Features (API Access, Chat Widget and Landing Page, 3rd Party Channels etc.) sind kostenpflichtig
+* ältere bzw. reife Lösung; präsentiert sich als die "leading conversational AI platform"; zeichnet auch für den relativ bekannten [Mitsuku-Chatbot](https://www.pandorabots.com/mitsuku/) verantwortlich
+* verarbeitet sowohl Texteingabe als auch gesprochene Sprache; unterstützt mehrere Sprachen
+* wird mittels AIML-Files (Artificial Intelligence Markup Language) oder visuellem Editor (Intents Tree und Chat Design) befüllt/bearbeitet; kostenlose Bibliotheken zum Weiterverwenden auf Github verfügbar (z. B. [Rosie](https://github.com/pandorabots/rosie)) oder mittels TSV-Datei importierbar 
+* kostenloser [Udemy-Kurs](https://www.udemy.com/course/artificial-intelligence-markup-language/) als Einstieg in AIML
+* Github-Integration für Versionierung und Kollaboration an AIML-Files
+* Eindruck MR: scheint recht solide, sympathischer Ansatz (AIML), visueller Editor ist etwas hakelig
+### Microsoft QnA Maker https://www.qnamaker.ai
+* getestet von MR
+* erstellt aus unterschiedlichen Ressourcen (aus URLs, pdf- und docx-Dateien mittels automatischer Extraktion oder aus tsv- oder xlsx-Dateien) oder mittels Frage-Antwort-Paaren im Web-Editor einen einfachen Bot
+* bietet zusätzlich umfangreiche Smalltalk-Bibliotheken in verschiedenen Sprachen
+* bietet eine Testmöglichkeit und einfache Veröffentlichung (als Bot-Service) am Microsoft-Azure-Portal
+* Eindruck MR: funktioniert sehr gut, sehr einfach gehalten im Vergleich zum recht komplexen Microsoft Bot Service
+### Chatfuel https://chatfuel.com/
+* ausschließlich für Facebook Messenger; Login für Chatfuel nur mit Facebook-Account möglich, benötigt eine Facebook-Page
+* Chat mit Chatfuel-Bots benötigen ebenfalls einen Facebook-Account (Messenger)
+* Anleitung und Hilfestellung: [Udemy-Kurs](https://www.udemy.com/course/chatfuel-complete-guide-messenger-bots/), [Dokumentation](https://docs.chatfuel.com/en/), YouTube-Channel, Blog und Facebook-Gruppe
+* recht intuitiv aufgebaut - Bots werden in Form von Blöcken ("Automations") mit verschiedenen Elementen (Text, Bild/Gallery, Audio, Video) zusammengestellt, weitere Elemente (Verarbeitung von User-Daten, Daten-Export/-Import, Such-Plugins etc.) und vordefinierte Flows bzw. komplette Bot-Templates sind verfügbar.
+* Texteingaben der NutzerInnen können mittels "AI" erkannt werden; diese muss mittels Regeln trainiert werden.
+* Weitere Funktionen: menschlicher Live-Chat-Einstieg, Analytics, mit speziellen Attributen versehbare Nutzerlisten, Akquise neuer NutzerInnen durch Webseitenintegration und "Re-Engagement"-Maßnahmen (Messages versenden)
+### ManyChat
+### MobileMonkey https://mobilemonkey.com
+* noch zu testen
+* für Facebook Messenger
+* Spezialität: Marketing, Leadgenerierung
+### Botsify https://botsify.com
+* noch zu testen
+* Spezialität: Human Handover and Takeover
+* Feature: Chatbot for Education
+### ChatterOn https://www.chatteron.io
+* noch zu testen
+* Spezialitäten: Einfachheit, vordefinierte Chatbots
+### SAP Conversational AI https://cai.tools.sap/
+### Google Dialogflow https://dialogflow.com/
+### Microsoft [Azure Bot Service](https://azure.microsoft.com/de-de/services/bot-service/) und [Bot Framework](https://dev.botframework.com/)
+* Framework und Tools für die Bot-Erstellung (SDK); die Bots können auf dem [Azure-Portal](https://portal.azure.com/#home) gehostet werden (Bot Service)
+* umfangreiches "Ökosystem" (siehe https://github.com/microsoft/botframework-sdk#bot-framework-ecosystem) mit Komponenten, die miteinander kombiniert werden können; Bots können direkt im Azure-Portal oder mithilfe von frei verfügbaren C#-/JavaScript-/Python-Vorlagen erstellt werden
+* gut dokumentiert (https://docs.microsoft.com/de-de/azure/bot-service/?view=azure-bot-service-4.0)
+### IBM Watson Assistant https://www.ibm.com/cloud/watson-assistant/
+* noch zu testen
+* Spezialität: Hardware- und Software-Integration (Internet of Things)
+### Ada https://www.ada.support/
+* Schwerpunkt auf kommerziellen Kundenservice (customer experience)
+* Demo nur auf Nachfrage
 
 # Chatbots zum Selbsthosten (Programmbibliotheken)
-* https://hubot.github.com/
-  * Node.js-basiert, wird durch Scripts (für "Fähigkeiten") und Adapters (für Kommunikationsplattformen/"Backends") erweitert
-* https://botkit.ai/
-  * "Botkit: Building Blocks for Building Bots" (https://botkit.ai/docs/v4/ [18.12.2019])
-  * "An open source developer tool for building chat bots, apps and custom integrations for major messaging platforms." (https://botkit.ai [18.12.2019])
-  * Each Botkit bot is actually a Node.js app, made up of the Botkit core library, a basic web server, and the application logic and plugins that combine to make your bot special. (https://botkit.ai/getstarted.html [18.12.2019])
-  * wurde 2018 von Microsoft aufgekauft, Teil des [Microsoft Bot Framework](https://dev.botframework.com/)
-  * bietet auch eine grafische Oberfläche an ("Botkit CMS")
-* Botpress https://botpress.com/
-  * "Botpress is a flexible, fully on-prem chatbot platform for enterprises to automate conversations & workflows."
-  * vor kurzem (bis 01/2020) lag die Betonung noch auf Open Source (https://botpress.io/), nun auf Enterprise Services; Grundidee: eine Art Wordpress für Bots (siehe Summary unter https://botpress.com/learn/how-to)
-  * populärste Open-Source-Bot-Plattform (https://github.com/botpress/botpress)
-  * Komplettpaket (keine externen Abhängigkeiten); kann lokal (Windows, MacOS, Linux), on premises oder in der Cloud gehostet werden, Basis-Version (Community Plan/Edition) kostenfrei erhältlich, Pro Edition mit weiteren Features gegen Bezahlung (Rollen, Branding, Support etc.; später auch Hosting geplant)
-  * enthält NLU-Engine (mit Unterstützung von über 20 Sprachen), Admin-Dashboard zur Verwaltung bzw. "Studio" zum Trainieren und Testen des Bots, grafischen Flow-Editor, Chat-Emulator(en), Unterstützung verschiedener Chat-Plattformen/Channels
-  * Weitere Module sind verfügbar bzw. können selbst entwickelt werden
-* ChatterBot https://chatterbot.readthedocs.io/en/stable/index.html, https://github.com/gunthercox/ChatterBot
-  * Beispiel für eine Python-Bot-Bibliothek
-  * "ChatterBot is a machine-learning based conversational dialog engine build in Python which makes it possible to generate responses based on collections of known conversations."
-  * Sprachunabhängig, Machine-Learning-basiert
-  * startet völlig untrainiert, kann aber mit bestehenden Korpora trainiert werden (chatterbot-corpus package)
-* Telegram Bots https://core.telegram.org/bots
-* Rasa
-  * [Open Source](https://github.com/RasaHQ)
-  * "Rasa Open Source is a framework for natural language understanding, dialogue management, and integrations. Rasa X is a free toolset used to improve contextual assistants built using Rasa Open Source. Together, they include all the features to create great text- and voice-based assistants and chatbots."
-  * besteht aus zwei Komponenten: NLU ("Rasa NLU is an open-source natural language processing tool for intent classification, response retrieval and entity extraction in chatbots.") und Core (Dialogue Engine)
-  * kann on Premises oder in der Cloud gehostet werden
-  * [Dokumentation](https://rasa.com/docs/), [YouTube-Anleitungen](https://www.youtube.com/channel/UCJ0V6493mLvqdiVwOKWBODQ) und [Forum](https://forum.rasa.com/) verfügbar
+### Hubot https://hubot.github.com/
+* Node.js-basiert, wird durch Scripts (für "Fähigkeiten") und Adapters (für Kommunikationsplattformen/"Backends") erweitert
+### Botkit https://botkit.ai/
+* "Botkit: Building Blocks for Building Bots" (https://botkit.ai/docs/v4/ [18.12.2019])
+* "An open source developer tool for building chat bots, apps and custom integrations for major messaging platforms." (https://botkit.ai [18.12.2019])
+* Each Botkit bot is actually a Node.js app, made up of the Botkit core library, a basic web server, and the application logic and plugins that combine to make your bot special. (https://botkit.ai/getstarted.html [18.12.2019])
+* wurde 2018 von Microsoft aufgekauft, Teil des [Microsoft Bot Framework](https://dev.botframework.com/)
+* bietet auch eine grafische Oberfläche an ("Botkit CMS")
+### Botpress https://botpress.com/
+* "Botpress is a flexible, fully on-prem chatbot platform for enterprises to automate conversations & workflows."
+* vor kurzem (bis 01/2020) lag die Betonung noch auf Open Source (https://botpress.io/), nun auf Enterprise Services; Grundidee: eine Art Wordpress für Bots (siehe Summary unter https://botpress.com/learn/how-to)
+* populärste Open-Source-Bot-Plattform (https://github.com/botpress/botpress)
+* Komplettpaket (keine externen Abhängigkeiten); kann lokal (Windows, MacOS, Linux), on premises oder in der Cloud gehostet werden, Basis-Version (Community Plan/Edition) kostenfrei erhältlich, Pro Edition mit weiteren Features gegen Bezahlung (Rollen, Branding, Support etc.; später auch Hosting geplant)
+* enthält NLU-Engine (mit Unterstützung von über 20 Sprachen), Admin-Dashboard zur Verwaltung bzw. "Studio" zum Trainieren und Testen des Bots, grafischen Flow-Editor, Chat-Emulator(en), Unterstützung verschiedener Chat-Plattformen/Channels
+* Weitere Module sind verfügbar bzw. können selbst entwickelt werden
+### ChatterBot https://chatterbot.readthedocs.io/en/stable/index.html, https://github.com/gunthercox/ChatterBot
+* Beispiel für eine Python-Bot-Bibliothek
+* "ChatterBot is a machine-learning based conversational dialog engine build in Python which makes it possible to generate responses based on collections of known conversations."
+* Sprachunabhängig, Machine-Learning-basiert
+* startet völlig untrainiert, kann aber mit bestehenden Korpora trainiert werden (chatterbot-corpus package)
+### Telegram Bots https://core.telegram.org/bots
+### Rasa
+* [Open Source](https://github.com/RasaHQ)
+* "Rasa Open Source is a framework for natural language understanding, dialogue management, and integrations. Rasa X is a free toolset used to improve contextual assistants built using Rasa Open Source. Together, they include all the features to create great text- and voice-based assistants and chatbots."
+* besteht aus zwei Komponenten: NLU ("Rasa NLU is an open-source natural language processing tool for intent classification, response retrieval and entity extraction in chatbots.") und Core (Dialogue Engine)
+* kann on Premises oder in der Cloud gehostet werden
+* ausführliche [Dokumentation](https://rasa.com/docs/), [YouTube-Anleitungen](https://www.youtube.com/channel/UCJ0V6493mLvqdiVwOKWBODQ) und [Community/Forum](https://forum.rasa.com/) verfügbar
 
 # Chat-Plattformen (= Kanäle/Channels, wo Bots operieren)
-* Slack
-* Facebook Messenger
-* Telegram
-* Whatsapp
- * Business App für Kleinunternehmen (https://www.whatsapp.com/business)
- * Business API für mittlere und große Unternehmen (https://www.whatsapp.com/business/api; kommerziell, nicht ohne weiteres nutzbar)
-* MS Teams (Anleitung: https://docs.microsoft.com/en-us/microsoftteams/platform/bots/what-are-bots), bevorzugt mit MS Bot Framework
-* Alexa (Skills); Google Assistant (bevorzugt mit Dialogflow)
-* Webseite/Widget
+### Slack
+### Facebook Messenger
+### Telegram
+### Whatsapp
+* Business App für Kleinunternehmen (https://www.whatsapp.com/business)
+* Business API für mittlere und große Unternehmen (https://www.whatsapp.com/business/api; kommerziell, nicht ohne weiteres nutzbar)
+### MS Teams (Anleitung: https://docs.microsoft.com/en-us/microsoftteams/platform/bots/what-are-bots), bevorzugt mit MS Bot Framework
+### Alexa (Skills); Google Assistant (bevorzugt mit Dialogflow)
+### Webseite/Widget
 
 # Spracherkennung / NLP (Natural Language Processor/Processing), NLU (Understanding)
-* Microsoft LUIS (Language Understanding): https://www.luis.ai/home
-* Amazon Lex (Service zur Erstellung von Konversationsschnittstellen für Sprache und Text): https://aws.amazon.com/de/lex/
-* https://wit.ai/ (open and extensible natural language platform for developers)
-* Dialogflow https://dialogflow.com/ (Google)
+### Microsoft LUIS (Language Understanding): https://www.luis.ai/home
+### Amazon Lex (Service zur Erstellung von Konversationsschnittstellen für Sprache und Text): https://aws.amazon.com/de/lex/
+### https://wit.ai/ (open and extensible natural language platform for developers)
+### Dialogflow https://dialogflow.com/ (Google)
 
 # Automatisierung
-* 
+* Chat-Automatisierung (z. B. mit [Olark](https://www.olark.com/))
