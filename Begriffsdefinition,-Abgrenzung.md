@@ -26,11 +26,27 @@ Die Fähigkeit, aus Erfahrungen zu lernen und dadurch die Leistung zu verbessern
 
 # Abgrenzung, Systematisierung, Kategorisierung, Typologie
 * Funktionsraster (vgl. [Antworteure – Audience Response Systems](https://www.brandhofer.cc/antworteure/) von G. Brandhofer und E. Höfler)
+  * Bezeichnung, URL(s)
+  * Hersteller, Serverstandort(e)
+  * Voraussetzungen (Was ist erforderlich, um den Dienst nutzen zu können? Accounts, Software, eigene Infrastruktur etc.)
+  * Handhabung (Welche Kompetenzen benötigt man und wie komplex/kompliziert ist die Nutzung des Service?)
+  * Flexibilität und Skalierbarkeit (Welche Möglichkeiten der Weiterentwicklung von KIPs werden angeboten? Integration in andere Dienste/Plattformen, APIs etc.)
+  * Steuerungsmöglichkeiten und Transparenz (Ist die Performanz des KIP - abseits der Wissensbasis - nachvollziehbar und beeinflussbar?)
+  * Templates (Welche Arten von Vorlagen stehen zur Verfügung?)
+  * Anleitungen, Dokumentation, Support (Welche Hilfestellungen werden geboten?)
+  * unterstützte Kanäle und/oder Sprachassistenten (Welche Chat-Plattformen und/oder Sprachassistenten werden unterstützt?)
+  * unterstützte Sprachen (Welche Sprachen - sofern NLP/NLU integriert ist - versteht der Künstliche Interaktionspartner von sich aus?)
+  * gemeinsame Bearbeitung / Kollaboration (Wird die Bearbeitung durch mehrere Personen unterstützt, und wie?)
+  * Kosten (Wie sind die Preismodelle gestaltet und welche Kosten fallen in etwa an?)
+  * Weitere Features und Funktionen
+    * Datensammlung, [Leadgenerierung](https://de.wikipedia.org/wiki/Leadgenerierung)
+    * Analytics
+    * "Human Takeover" (Möglichkeiten und Modalitäten des Eingriffs in die Diskussion durch Menschen)
 * geeignete Visualisierungsmöglichkeiten, um Grenzbereiche/Überlappungen/Verortungen etc. aufzeigen zu können?
   * Euler-Diagramm (https://de.wikipedia.org/wiki/Mengendiagramm)
 
 # verwandte Begriffe:
-* Automatisierung (als Zweck oder Einsatzszenario für Bots und Co.)
+* Automatisierung (als Zweck oder Einsatzszenario für Bots und Co.); ev. Chat-Automatisierung als Vorstufe von Chatbots
 * Maschinelles Lernen
 * Data Science 
 * Deep Learning
