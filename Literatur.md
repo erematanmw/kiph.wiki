@@ -18,3 +18,7 @@ Zawacki-Richter, O., Marín, V.I., Bond, M. et al. Systematic review of research
 Saracevic, M., Ebner, M., and Ebner, M. (2020). Potential of Bots for Encyclopedia. IPSI BgD Transactions on Internet Research (TIR), 16(1). http://ipsitransactions.org/journals/papers/tir/2020jan/p8.pdf
 
 ### Konferenzbeiträge
+
+### Überblickslisten
+
+Gunnell, M. (2019). The 8 Best Chatbot Builders in 2020: For Marketers, Customer Support, and More. Zapier Blog, 17. Dezember 2019. https://zapier.com/blog/best-chatbot-builders/.
