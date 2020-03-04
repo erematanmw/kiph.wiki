@@ -50,8 +50,17 @@
 * Spezialität: Human Handover and Takeover
 * Feature: Chatbot for Education
 ### ChatterOn https://www.chatteron.io
-* noch zu testen
-* Spezialitäten: Einfachheit, vordefinierte Chatbots
+* getestet von MR; Eindruck: besticht durch Einfachheit, bietet aber dennoch umfangreiche Gestaltungsmöglichkeiten
+* Indisches Produkt, scheint mit [Leena AI](https://leena.ai/) (AI-powered HR Assistant) zusammenzuhängen
+* "Build Chat bots in under 5 minutes! The best AI platform for building chat bots." [https://chatteron.io, 04.03.2020]
+* Login mit Google-, Facebook- und Github-Account oder selbst erstelltem ChatterOn-Account möglich
+* freie Nutzung bis zu 15.000 Messages pro Monat (Startup plan), danach $0,001 pro Message (Business plan)
+* Spezialitäten: Chatbot-Vorlagen (7 Templates: E-commerce, Image Filter, Hotel Booking, Movie Tickets, News feed, Survey, Pick up lines sowie "leerer" Bot), jeweils mit vordefinierten Intents (allerdings rein englischsprachig)
+* Interaktionsformate des Bots: Text mit optionalen Buttons, Card-Carousel, Foto, Video, File; jeweils statisch (vordefiniert) oder dynamisch (mittels APIs/Webhooks generiert); jeweils mit optionalen Quick Replies (vordefinierten Antwortmöglichkeiten)
+* Ausgabekanäle: Webseite (Embed-Code mit umfassenden Gestaltungsmöglichkeiten), Facebook Messenger und Workplace
+* Visueller Editor ("Flow Builder") zur Erstellung und Verknüpfung von Gesprächs-"Modulen", Definition von Intents, Entities und Parametern (Context)
+* weitere Features: Überwachen des Chatverlaufs und manuelles Eingreifen; Analytics; Monetization/Werbung mithilfe der RadBot Advertising API; Backup-Möglichkeit (Backups sind allerdings nicht herunterladbar)
+* Anleitung: [Dokumentation](https://docs.chatteron.io/), Video-Einführungen, Demo-Bot
 ### SAP Conversational AI https://cai.tools.sap/
 ### Google Dialogflow https://dialogflow.com/
 ### Microsoft [Azure Bot Service](https://azure.microsoft.com/de-de/services/bot-service/) und [Bot Framework](https://dev.botframework.com/)
