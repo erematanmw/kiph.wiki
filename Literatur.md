@@ -19,6 +19,14 @@ Saracevic, M., Ebner, M., and Ebner, M. (2020). Potential of Bots for Encycloped
 
 ### Konferenzbeiträge
 
+Winkler, R., & Söllner, M. (2018). Unleashing the Potential of Chatbots in Education: A State-Of-The-Art Analysis. Academy of Management Annual Meeting (AOM), Chicago, USA. https://www.alexandria.unisg.ch/254848/
+
+### Präsentationen, Whitepapers
+
+Prieto Preboste, S. (2019). Chatbots in Education. Vantaa, 16. Mai 2019. https://www.eamk.fi/globalassets/tutkimus-ja-kehitys--research-and-development/tki-projektien-lohkot-ja-tiedostot/eamk/projekti/tapahtumat/chatbots-in-education-3.pdf.
+
+Garcia Brustenga, G., Fuertes-Alpiste, M., Molas-Castells, N. (2018). Briefing paper: chatbots in education. Barcelona: eLearn Center. Universitat Oberta de Catalunya. https://doi.org/10.7238/elc.chatbots.2018
+
 ### Überblickslisten
 
 Gunnell, M. (2019). The 8 Best Chatbot Builders in 2020: For Marketers, Customer Support, and More. Zapier Blog, 17. Dezember 2019. https://zapier.com/blog/best-chatbot-builders/.
