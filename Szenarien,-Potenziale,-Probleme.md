@@ -1,5 +1,5 @@
 # Didaktik 
-* Motivation
+* Motivation, Herausforderungen bieten
   * ggf. in Kombination mit Learning Analytics (Tracking des Lernfortschritts, Lob, Wettbewerb/Vergleich mit anderen Lernenden etc.)
 * Erinnerung
   * Studierende werden an Termine, Abgaben, geplante Aktivitäten etc. erinnert.
@@ -10,15 +10,18 @@
 * Lernunterstützung
   * z. B. "Lehrgespräch": wöchentliches Nacharbeiten des Lernstoffs einer Vorlesung; Chatbot lässt sich die Kernaussagen der vergangenen Vorlesung erläutern, stellt nur, beantwortet aber keine Fragen, geht auf die Antworten der Nutzer ein; https://www.hochschule-ruhr-west.de/news/datensaetze-presse/2020/delina-2020-virtuelles-lehrgespraech/
 * Tutoring
+* formative Assessments mittels KIP
 * Evaluation mittels Bot anstelle einer Umfrage (vgl. Hubert.ai)
 * Onboarding, Orientierung
 * Vermittlung/Vernetzung von Personen (Lehrende <> Lernende, Lernende <> Lernende, Gruppenbildung etc.)
-* Coaching
+* Coaching; Kompetenzaufbau durch KIP?
   * Reflexionsfragen
   * periodische Zusammenfassungen, Wiederholungen etc.
-* Bot für "Learning in the Workflow"; Bot als unsichtbares oder sprechendes Lern- bzw. Wissensmanagementsystem
+  * Steigerung von Lerneffizienz, Selbstmanagement etc.
+* Bot für "Learning in the Workflow"; Bot als unsichtbares oder sprechendes Lern- bzw. Wissensmanagementsystem ("invisible LMS")
   * "Otto" von Learning Pool https://learningpool.com/learning-pool-launches-lds-first-virtual-learning-assistant/
   * Bot als Ergänzung von Lernmanagementsystem(en) und Learning Record Store(s) im Sinne eines modernen EPSS (elektronisches Performance Support System); vgl. [Hahn 2019, S. 88ff.](https://github.com/erematanmw/kiph/wiki/Literatur#b%C3%BCcher)
+* Ersatz bzw. Weiterentwicklung von "pedagogical agents and traditional intelligent tutoring systems" (Winkler & Söllner, 2018, S. 3f.)
 
 # Organisation
 * Studienberatung
@@ -50,6 +53,9 @@
 # Vorteile, Potenziale
 * simulierte menschliche Interaktion, persönliche Ansprache (menschliches Bedürfnis)
 * in Alltags-Kommunikationskanäle integriert (keine gesonderte Plattform)
+* individuelle Unterstützung (auch für Massen, u. a. auch in MOOCs)
+* Personalisierung: Interaktionsmodalitäten und "Charakter" des KIP können (prinzipiell) auf individuelle Bedürfnisse zugeschnitten werden
+* entspanntere, fehlertolerantere (?) Atmosphäre im Vergleich zur Interaktion mit menschlichen Autoritäten ((Winkler & Söllner, 2018, S. 24)
 
 # generelle Probleme, Herausforderungen
 * Interoperabilität (Bot operiert auf mehreren Plattformen)
@@ -57,9 +63,15 @@
 * Daten, Tracking, Userprofile, Datenschutz
 * Entmündigung, Erziehung zur Unmündigkeit durch digitale Assistenten?
 * Abhängigkeit von Anbietern
+  * meist proprietäre, geschlossene Systeme
+  * viele Chatbot-Entwicklungsplattformen sind nur als Cloud-Service verfügbar
+  * Daten sind oft nicht exportierbar und in anderen Kontexten verwendbar
 * Transparenz
   * Gibt sich ein Bot als solcher zu erkennen?
   * [Botometer](https://botometer.iuni.iu.edu/#!/) (ehemals BotOrNot): prüft Twitter-Accounts, ob sie Bots sind oder nicht
 * Gewöhnungseffekt: Vielleicht sind Bots und Co. nicht mehr interessant, wenn sie einmal etabliert sind?
+* Novelty Effect: KIP könnten anfangs oder überhaupt nur aufgrund der neuen (?) Technologie und des neuen Umfelds interessant sein, aber kein nachhaltiges Medium darstellen (vgl. Winkler & Söllner, 2018, S. 17)
 * Ethik
 * "richtige" Erwartungshaltung gegenüber Chatbots: echte (wenn auch künstliche) Persönlichkeit oder nur einfaches Werkzeug mit beschränkter Interaktion (aufgeklärte Haltung)? vgl. [Lloyd 2016](https://medium.com/@alexislloyd/mechanomorphs-and-the-politeness-of-machines-be69fd1c7d6b), [Soelzer 2016](https://blog.howdy.ai/where-many-bots-will-fail-68ae163e2473)
+* Gefahr eines trivialeren Kommunikationsstils im Umgang mit KIP (kurze Sätze, reduziertes Vokabular, Profanität, Ablenkung; vgl. Winkler & Söllner, 2018, S. 20 und 26)
+* nur eingeschränkte Möglichkeiten der Evaluation des KIP-Einsatzes
