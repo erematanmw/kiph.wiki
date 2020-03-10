@@ -63,6 +63,10 @@
 * Anleitung: [Dokumentation](https://docs.chatteron.io/), Video-Einführungen, Demo-Bot
 ### SAP Conversational AI https://cai.tools.sap/
 ### Google Dialogflow https://dialogflow.com/
+* "Dialogflow ist eine NLU-Plattform (Natural Language Understanding), mit der Sie auf einfache Weise eine dialogorientierte Benutzeroberfläche erstellen und in mobile Apps, Webanwendungen, Geräte, Bots, Sprachdialogsysteme usw. einbinden können." https://cloud.google.com/dialogflow/docs [10.03.2020]
+* Text- oder Audioeingabe möglich, unterstützt mehr als 20 Sprachen
+* weitere Features: 40 vordefinierte Agents, integrierter Code-Editor (Cloud Functions für Firebase ), Wissensconnectors (Antworten werden aus bestehenden Daten und Wissensbeständen extrahiert), automatisierter Telefondienst (Beta), Sentimentanalyse, Verbindung mit Smart- und IoT-Geräten (vgl. https://cloud.google.com/dialogflow [10.03.2020)]
+* Umfangreiche Dokumentation (auch auf Deutsch) mit Videos: https://cloud.google.com/dialogflow/docs
 ### Microsoft [Azure Bot Service](https://azure.microsoft.com/de-de/services/bot-service/) und [Bot Framework](https://dev.botframework.com/)
 * Framework und Tools für die Bot-Erstellung (SDK); die Bots können auf dem [Azure-Portal](https://portal.azure.com/#home) gehostet werden (Bot Service)
 * umfangreiches "Ökosystem" (siehe https://github.com/microsoft/botframework-sdk#bot-framework-ecosystem) mit Komponenten, die miteinander kombiniert werden können; Bots können direkt im Azure-Portal oder mithilfe von frei verfügbaren C#-/JavaScript-/Python-Vorlagen erstellt werden
