@@ -3,13 +3,15 @@
 ## Kick-off: 18. November 2019
 Uni Graz, ZDLL-Büro
 
-## 8. April 2020, 10:00-16:00 Uhr
-Präsenztreffen mit Videokonferenz-Option
-Uni Graz, ZDLL-Besprechungsraum (Liebiggasse 9, 2. Stock, linke Tür)
+## 8. April 2020
+~~10:00-16:00 Uhr~~ 10:00-12:00 Uhr  
+~~Präsenztreffen mit Videokonferenz-Option~~
+~~Uni Graz, ZDLL-Besprechungsraum (Liebiggasse 9, 2. Stock, linke Tür)~~  
+Videokonferenz mit Skype for Business, Link folgt
 ### Agenda
-#### Vormittag
+#### Teil 1
 * Vorstellung/Diskussion Bot-Lösungen (offener Workshop)
-#### Nachmittag
+#### Teil 2
 * Leitfaden: Struktur festlegen, Schwerpunkte setzen
 * Leitfaden: allgemeine Teile besprechen
   * Ausrichtung
