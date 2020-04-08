@@ -8,6 +8,8 @@ Uni Graz, ZDLL-Büro
 ~~Präsenztreffen mit Videokonferenz-Option~~
 ~~Uni Graz, ZDLL-Besprechungsraum (Liebiggasse 9, 2. Stock, linke Tür)~~  
 Videokonferenz mit Skype for Business, Link: https://meet.uni-graz.at/michael.raunig/YYRB81W7 
+Protokoll: https://drive.google.com/drive/folders/17F9dJ5kjyRVBE5lS378bLJp8d9QsWWzz
+
 ### Agenda
 #### Teil 1
 * Vorstellung/Diskussion Bot-Lösungen (offener Workshop)
