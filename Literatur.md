@@ -13,6 +13,8 @@ Hochschulbildung. Didaktische Innovationen aus den Fachdisziplinen 2., vollstän
 
 ### Journal-Beiträge
 
+Popenici, S.A.D., Kerr, S. Exploring the impact of artificial intelligence on teaching and learning in higher education. RPTEL 12, 22 (2017). https://doi.org/10.1186/s41039-017-0062-8
+
 Zawacki-Richter, O., Marín, V.I., Bond, M. et al. Systematic review of research on artificial intelligence applications in higher education – where are the educators?. Int J Educ Technol High Educ 16, 39 (2019) [doi:10.1186/s41239-019-0171-0](https://doi.org/10.1186/s41239-019-0171-0)
 
 Saracevic, M., Ebner, M., and Ebner, M. (2020). Potential of Bots for Encyclopedia. IPSI BgD Transactions on Internet Research (TIR), 16(1). http://ipsitransactions.org/journals/papers/tir/2020jan/p8.pdf
