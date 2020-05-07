@@ -18,15 +18,19 @@
 * bietet unterschiedliche Chat-Templates (aktuell 3 recht einfache für den Education-Bereich; keine Gestaltungsmöglichkeit!), die Auswertung erfolgt mithilfe einer Textanalyse-Engine
 * individueller Link und QR-Code zur "Umfrage" wird zur Verfügung gestellt
 * Eindruck MR: sehr simpel, zu eingeschränkt (Sprache, vorgefertigter Gesprächsverlauf etc.)
+
 ### Pandorabots https://home.pandorabots.com
 * gestestet von MR
 * kostenlos zu testen (Sandbox); weitere Features (API Access, Chat Widget and Landing Page, 3rd Party Channels etc.) sind kostenpflichtig
 * ältere bzw. reife Lösung; präsentiert sich als die "leading conversational AI platform"; zeichnet auch für den relativ bekannten [Mitsuku-Chatbot](https://www.pandorabots.com/mitsuku/) verantwortlich
 * verarbeitet sowohl Texteingabe als auch gesprochene Sprache; unterstützt mehrere Sprachen
-* wird mittels AIML-Files (Artificial Intelligence Markup Language) oder visuellem Editor (Intents Tree und Chat Design) befüllt/bearbeitet; kostenlose Bibliotheken zum Weiterverwenden auf Github verfügbar (z. B. [Rosie](https://github.com/pandorabots/rosie)) oder mittels TSV-Datei importierbar 
+* wird mittels AIML-Files (Artificial Intelligence Markup Language) oder visuellem Editor (Intents Tree und Chat Design) befüllt/bearbeitet; kostenlose Bibliotheken zum Weiterverwenden auf Github verfügbar (z. B. [Rosie](https://github.com/pandorabots/rosie)) oder importierbar 
 * kostenloser [Udemy-Kurs](https://www.udemy.com/course/artificial-intelligence-markup-language/) als Einstieg in AIML
-* Github-Integration für Versionierung und Kollaboration an AIML-Files
-* Eindruck MR: scheint recht solide, sympathischer Ansatz (AIML), visueller Editor ist etwas hakelig
+* Github-Integration für Versionierung und Kollaboration an AIML-Files; können aber auch heruntergeladen und lokal bearbeitet werden
+* visuelle Editoren: Intents Tree (Baumdiagramm) und Chat Design, zusätzlich Online-Texteditor für AIML
+* Live-Testmöglichkeit
+* Eindruck MR: scheint recht solide, sympathischer und äußerst flexibler Ansatz (AIML), Editoren sind etwas hakelig
+
 ### Microsoft QnA Maker https://www.qnamaker.ai
 * getestet von MR
 * erstellt aus unterschiedlichen Ressourcen (aus URLs, pdf- und docx-Dateien mittels automatischer Extraktion oder aus tsv- oder xlsx-Dateien) oder mittels Frage-Antwort-Paaren im Web-Editor einen einfachen Bot
@@ -61,7 +65,15 @@
 * Visueller Editor ("Flow Builder") zur Erstellung und Verknüpfung von Gesprächs-"Modulen", Definition von Intents, Entities und Parametern (Context)
 * weitere Features: Überwachen des Chatverlaufs und manuelles Eingreifen; Analytics; Monetization/Werbung mithilfe der RadBot Advertising API; Backup-Möglichkeit (Backups sind allerdings nicht herunterladbar)
 * Anleitung: [Dokumentation](https://docs.chatteron.io/), Video-Einführungen, Demo-Bot
+
 ### SAP Conversational AI https://cai.tools.sap/
+* getestet von MR
+* sehr aufgeräumte Lösung (wird in der Detailbearbeitung dann etwas komplexer)
+* Pricing unklar - aktuell keine Limits beim Basis-Account erkennbar
+* Besonderheit: Community-orientiert aufgebaut, einfaches Teilen von Bots mit Nutzer*innen, Organisationen und Teams (öffentlich oder privat); "Forks" von ganzen Bots sowie einzelnen Skills, Intents (zusätzlich Suchfunktion) und Entities; flexibleres Instrument als starre Bot-Templates
+* Versionierung von Bots, Readme für Skills
+* umfangreiche [Dokumentation](https://help.sap.com/viewer/product/SAP_CONVERSATIONAL_AI)
+
 ### Google Dialogflow https://dialogflow.com/
 * "Dialogflow ist eine NLU-Plattform (Natural Language Understanding), mit der Sie auf einfache Weise eine dialogorientierte Benutzeroberfläche erstellen und in mobile Apps, Webanwendungen, Geräte, Bots, Sprachdialogsysteme usw. einbinden können." https://cloud.google.com/dialogflow/docs [10.03.2020]
 * Text- oder Audioeingabe möglich, unterstützt mehr als 20 Sprachen
