@@ -37,22 +37,38 @@
 * bietet zusätzlich umfangreiche Smalltalk-Bibliotheken in verschiedenen Sprachen
 * bietet eine Testmöglichkeit und einfache Veröffentlichung (als Bot-Service) am Microsoft-Azure-Portal
 * Eindruck MR: funktioniert sehr gut, sehr einfach gehalten im Vergleich zum recht komplexen Microsoft Bot Service
+
 ### Chatfuel https://chatfuel.com/
+* getestet von MR (März und Mai 2020)
 * ausschließlich für Facebook Messenger; Login für Chatfuel nur mit Facebook-Account möglich, benötigt eine Facebook-Page
 * Chat mit Chatfuel-Bots benötigen ebenfalls einen Facebook-Account (Messenger)
 * Anleitung und Hilfestellung: [Udemy-Kurs](https://www.udemy.com/course/chatfuel-complete-guide-messenger-bots/), [Dokumentation](https://docs.chatfuel.com/en/), YouTube-Channel, Blog und Facebook-Gruppe
 * recht intuitiv aufgebaut - Bots werden in Form von Blöcken ("Automations") mit verschiedenen Elementen (Text, Bild/Gallery, Audio, Video) zusammengestellt, weitere Elemente (Verarbeitung von User-Daten, Daten-Export/-Import, Such-Plugins etc.) und vordefinierte Flows bzw. komplette Bot-Templates sind verfügbar.
 * Texteingaben der NutzerInnen können mittels "AI" erkannt werden; diese muss mittels Regeln trainiert werden.
-* Weitere Funktionen: menschlicher Live-Chat-Einstieg, Analytics, mit speziellen Attributen versehbare Nutzerlisten, Akquise neuer NutzerInnen durch Webseitenintegration und "Re-Engagement"-Maßnahmen (Messages versenden)
-### ManyChat
+* Weitere Funktionen: menschlicher Live-Chat-Einstieg, Analytics, mit speziellen Attributen versehbare Nutzerlisten, Akquise neuer NutzerInnen durch Webseitenintegration ("Plugin" für normale Websiten, Facebook Page oder eigene Landing Page), Facebook Ads und "Re-Engagement"-Maßnahmen (Messages versenden etc.)
+
+### ManyChat https://manychat.com
+* getestet von MR (März und Mai 2020)
+* Funktionsumfang vergleichbar mit Chatfuel; optisch, von den Bezeichnungen und vom Aufbau her anders
+* Marketing-Instrument: "Broadcasts"
+* grafischer Flow Builder oder einfacherer Basic Builder für das Konversationsdesign
+
 ### MobileMonkey https://mobilemonkey.com
-* noch zu testen
-* für Facebook Messenger
-* Spezialität: Marketing, Leadgenerierung
+* getestet von MR (Mai 2020)
+* Login mit Facebook-Account (Voraussetzung); zusätzlich muss eine Facebook-Page eingerichtet bzw. verknüpft und berechtigt werden
+* einige Bot-Templates verfügbar (vornehmlich für kommerzielle Unternehmen)
+* Spezialität: Marketing, Leadgenerierung (z. B. über Follower der Facebook-Seite, Facebook Ads oder Landing Pages)
+* Chat-Kanäle: Facebook Messenger oder Webseite-Widget (via Facebook Messenger oder OmniChat: hauseigene Lösung, kein Login zum Chatten erforderlich)
+* "Inbox" mit Chatverläufen und Live-Chat-Möglichkeit. Basale Nutzerdaten von Facebook-Messenger-Chats (Name, Geschlecht, Sprache, Zeitzone, Facebook-Profilseite etc.) sowie einige Dienst-spezifische Daten werden protokolliert (Konversationszeiten), aber auch frei erstellbare Notizen bzw. frei definierbare Tags und Attribute können eingegeben werden
+* "Audiences": Nutzer*innen können in spezielle Gruppen unterteilt werden
+* einfacher Bot Builder mit der Möglichkeit, Chatbots im Dialog- oder im Q&A-Format zu gestalten (keine Intents)
+* Marketing-Tools: "Drip Campaigns", "Chat Blaster", "RSS Blaster" und "Connections" (Anbindung an andere Systeme)
+
 ### Botsify https://botsify.com
 * noch zu testen
 * Spezialität: Human Handover and Takeover
 * Feature: Chatbot for Education
+
 ### ChatterOn https://www.chatteron.io
 * getestet von MR; Eindruck: besticht durch Einfachheit, bietet aber dennoch umfangreiche Gestaltungsmöglichkeiten
 * Indisches Produkt, scheint mit [Leena AI](https://leena.ai/) (AI-powered HR Assistant) zusammenzuhängen
