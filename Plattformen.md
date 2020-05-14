@@ -95,26 +95,32 @@
 * Text- oder Audioeingabe möglich, unterstützt mehr als 20 Sprachen
 * weitere Features: 40 vordefinierte Agents, integrierter Code-Editor (Cloud Functions für Firebase ), Wissensconnectors (Antworten werden aus bestehenden Daten und Wissensbeständen extrahiert), automatisierter Telefondienst (Beta), Sentimentanalyse, Verbindung mit Smart- und IoT-Geräten (vgl. https://cloud.google.com/dialogflow [10.03.2020)]
 * Umfangreiche Dokumentation (auch auf Deutsch) mit Videos: https://cloud.google.com/dialogflow/docs
+
 ### Microsoft [Azure Bot Service](https://azure.microsoft.com/de-de/services/bot-service/) und [Bot Framework](https://dev.botframework.com/)
 * Framework und Tools für die Bot-Erstellung (SDK); die Bots können auf dem [Azure-Portal](https://portal.azure.com/#home) gehostet werden (Bot Service)
 * umfangreiches "Ökosystem" (siehe https://github.com/microsoft/botframework-sdk#bot-framework-ecosystem) mit Komponenten, die miteinander kombiniert werden können; Bots können direkt im Azure-Portal oder mithilfe von frei verfügbaren C#-/JavaScript-/Python-Vorlagen erstellt werden
 * gut dokumentiert (https://docs.microsoft.com/de-de/azure/bot-service/?view=azure-bot-service-4.0)
+
 ### IBM Watson Assistant https://www.ibm.com/cloud/watson-assistant/
 * noch zu testen
 * Spezialität: Hardware- und Software-Integration (Internet of Things)
+
 ### Ada https://www.ada.support/
 * Schwerpunkt auf kommerziellen Kundenservice (customer experience)
 * Demo nur auf Nachfrage
 
 # Chatbots zum Selbsthosten (Programmbibliotheken)
+
 ### Hubot https://hubot.github.com/
 * Node.js-basiert, wird durch Scripts (für "Fähigkeiten") und Adapters (für Kommunikationsplattformen/"Backends") erweitert
+
 ### Botkit https://botkit.ai/
 * "Botkit: Building Blocks for Building Bots" (https://botkit.ai/docs/v4/ [18.12.2019])
 * "An open source developer tool for building chat bots, apps and custom integrations for major messaging platforms." (https://botkit.ai [18.12.2019])
 * Each Botkit bot is actually a Node.js app, made up of the Botkit core library, a basic web server, and the application logic and plugins that combine to make your bot special. (https://botkit.ai/getstarted.html [18.12.2019])
 * wurde 2018 von Microsoft aufgekauft, Teil des [Microsoft Bot Framework](https://dev.botframework.com/)
 * bietet auch eine grafische Oberfläche an ("Botkit CMS")
+
 ### Botpress https://botpress.com/
 * "Botpress is a flexible, fully on-prem chatbot platform for enterprises to automate conversations & workflows."
 * vor kurzem (bis 01/2020) lag die Betonung noch auf Open Source (https://botpress.io/), nun auf Enterprise Services; Grundidee: eine Art Wordpress für Bots (siehe Summary unter https://botpress.com/learn/how-to)
@@ -122,12 +128,15 @@
 * Komplettpaket (keine externen Abhängigkeiten); kann lokal (Windows, MacOS, Linux), on premises oder in der Cloud gehostet werden, Basis-Version (Community Plan/Edition) kostenfrei erhältlich, Pro Edition mit weiteren Features gegen Bezahlung (Rollen, Branding, Support etc.; später auch Hosting geplant)
 * enthält NLU-Engine (mit Unterstützung von über 20 Sprachen), Admin-Dashboard zur Verwaltung bzw. "Studio" zum Trainieren und Testen des Bots, grafischen Flow-Editor, Chat-Emulator(en), Unterstützung verschiedener Chat-Plattformen/Channels
 * Weitere Module sind verfügbar bzw. können selbst entwickelt werden
+
 ### ChatterBot https://chatterbot.readthedocs.io/en/stable/index.html, https://github.com/gunthercox/ChatterBot
 * Beispiel für eine Python-Bot-Bibliothek
 * "ChatterBot is a machine-learning based conversational dialog engine build in Python which makes it possible to generate responses based on collections of known conversations."
 * Sprachunabhängig, Machine-Learning-basiert
 * startet völlig untrainiert, kann aber mit bestehenden Korpora trainiert werden (chatterbot-corpus package)
+
 ### Telegram Bots https://core.telegram.org/bots
+
 ### Rasa
 * [Open Source](https://github.com/RasaHQ)
 * "Rasa Open Source is a framework for natural language understanding, dialogue management, and integrations. Rasa X is a free toolset used to improve contextual assistants built using Rasa Open Source. Together, they include all the features to create great text- and voice-based assistants and chatbots."
@@ -136,12 +145,16 @@
 * ausführliche [Dokumentation](https://rasa.com/docs/), [YouTube-Anleitungen](https://www.youtube.com/channel/UCJ0V6493mLvqdiVwOKWBODQ) und [Community/Forum](https://forum.rasa.com/) verfügbar
 
 # Chat-Plattformen (= Kanäle/Channels, wo Bots operieren)
+
 ### Slack
 ### Facebook Messenger
+* API bzw. "Messenger Platform" seit 2016
+* äußerst liberal in Bezug auf Bots - Bots sind sehr willkommen
 ### Telegram
 ### Whatsapp
 * Business App für Kleinunternehmen (https://www.whatsapp.com/business)
 * Business API für mittlere und große Unternehmen (https://www.whatsapp.com/business/api; kommerziell, nicht ohne weiteres nutzbar)
+* WhatsApp Business Solution Providers (https://faq.whatsapp.com/en/smba/26000239/?category=5245263)
 ### MS Teams (Anleitung: https://docs.microsoft.com/en-us/microsoftteams/platform/bots/what-are-bots), bevorzugt mit MS Bot Framework
 ### Alexa (Skills); Google Assistant (bevorzugt mit Dialogflow)
 ### Webseite/Widget
