@@ -1,6 +1,7 @@
 # Theoretische Verortung von KIPH
  * Bot als Ergänzung von Lernmanagementsystem(en) und Learning Record Store(s) im Sinne eines modernen EPSS (elektronisches Performance Support System); vgl. [Hahn 2019, S. 88ff.](https://github.com/erematanmw/kiph/wiki/Literatur#b%C3%BCcher)
 * Ersatz bzw. Weiterentwicklung von "pedagogical agents and traditional intelligent tutoring systems" (Winkler & Söllner, 2018, S. 3f.)
+* Trend zum "assisted learning" (mmb Institut, 2019)
 
 # Didaktik 
 * Motivation, Herausforderungen bieten
@@ -28,7 +29,7 @@
 * Onboarding, Erstorientierung
   * strukturierter Gesprächsverlauf, um bestimmte Voraussetzungen (generelle Informationen, Kenntnisstand) zu schaffen und Voraussetzungen, Erwartungen und Wünsche abzufragen
 * Vermittlung/Vernetzung von Personen (Lehrende <> Lernende, Lernende <> Lernende, Gruppenbildung etc.)
-* Mentoring
+* "skalierbares" Mentoring
 * Coaching; Kompetenzaufbau durch KIP?
   * Reflexionsfragen
   * periodische Zusammenfassungen, Wiederholungen etc.
