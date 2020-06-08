@@ -25,8 +25,23 @@ Protokoll und Publikationen im gDrive Ordner: https://drive.google.com/drive/fol
   * Idee: Raster erstellen wie z. B. [Brandhofer/Höfler: Antworteure](https://docs.google.com/spreadsheets/d/1BEohAPkXWeAlNOpOEbbdKzTMIF_ILX2mNPwJswbGGm0/edit#gid=0)?
 * Verwandte Projekte (Digitalisierungsausschreibung)
 
-## Juli 2020: Abschlusstreffen und Präsentation der Ergebnisse
-###  Agenda
+## Juni 2020
+Datum und Zeit folgen
+Videokonferenz mit Skype for Business
+### Agenda
+* Zeitplan:
+  * bis KW 29: Komplettierung Publikation
+  * KW 29+30: Reviewphase 2 Wochen (Modalitäten)
+  * KW 31: Fertigstellung Wiki/Homepage
+  * KW 31: Finalisierung + Publikation
+* Leitfaden:
+  * Feedback bisher
+  * Besprechung der Teile "Einsatzszenarien" und "Ausblick"
+  * Formalia (Lizenz (auch Wiki!), Autorschaft etc.)
+* Optionen fürs Abschlusstreffen
+
+## Juli 2020: Abschlusstreffen
+### Agenda
 * Dissemination
 * Konzeption möglicher Weiterbildungsformate
 * Planung des weiteren Vorgehens und der künftigen Perspektiven des Projekts
