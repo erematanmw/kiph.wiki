@@ -82,6 +82,20 @@
 * weitere Features: Überwachen des Chatverlaufs und manuelles Eingreifen; Analytics; Monetization/Werbung mithilfe der RadBot Advertising API; Backup-Möglichkeit (Backups sind allerdings nicht herunterladbar)
 * Anleitung: [Dokumentation](https://docs.chatteron.io/), Video-Einführungen, Demo-Bot
 
+### Landbot.io http://landbot.io/
+* getestet von MR; Eindruck: äußerst intuitiv und sympathisch gestaltet
+* Mindmap-artiger Flow-Editor (Gesprächselemente werden auf einer Leinwand platziert, Verknüpfungen/Verbindungen für Verläufe können bearbeitet werden)
+* nur strukturierte Gespräche, keine Freitext-Eingaben (Chat) vorgesehen - keine Intents nötig;
+* Buttons und Fragetypen (Name, Text, E-Mail, Zahlen, Rating, Picture choice etc.)
+* praktische Einführungs-"Tour" mit den basalen Funktionen
+* Basic/Advanced-Bereiche im Editor
+* Bot kann bei Bedarf auch mit komplexeren Funktionen ausgestattet werden ("Power-ups", z. B. Bedingungen, nutzerspezifische Variablen etc.) oder an andere Web-Dienste angebunden werden
+* zusätzlich fertige, anpassbare Templates verfügbar
+* praktische, übersichtliche Analytics
+Kanäle: Web (optisch schön gestaltbar, verschiedene Darstellungsmöglichkeiten), WhatsApp, Facebook Messenger; andere Kanäle via API
+* Preview-Funktion
+* Freemium-Preismodell (gratis: 100 Chats/Monat und 30 Blocks/Bot)
+
 ### SAP Conversational AI https://cai.tools.sap/
 * getestet von MR
 * sehr aufgeräumte Lösung (wird in der Detailbearbeitung dann etwas komplexer)
