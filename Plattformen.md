@@ -151,11 +151,13 @@ Kanäle: Web (optisch schön gestaltbar, verschiedene Darstellungsmöglichkeiten
 
 ### Telegram Bots https://core.telegram.org/bots
 
-### Rasa
+### Rasa https://rasa.com/
 * [Open Source](https://github.com/RasaHQ)
-* "Rasa Open Source is a framework for natural language understanding, dialogue management, and integrations. Rasa X is a free toolset used to improve contextual assistants built using Rasa Open Source. Together, they include all the features to create great text- and voice-based assistants and chatbots."
-* besteht aus zwei Komponenten: NLU ("Rasa NLU is an open-source natural language processing tool for intent classification, response retrieval and entity extraction in chatbots.") und Core (Dialogue Engine)
-* kann on Premises oder in der Cloud gehostet werden
+* "Rasa Open Source is a machine learning framework for automated text and voice-based conversations. Rasa X is a tool that helps you build, improve, and deploy AI Assistants that are powered by the Rasa Open Source framework."
+* Rasa Open Source besteht aus zwei Komponenten: NLU ("Rasa NLU is an open-source natural language processing tool for intent classification, response retrieval and entity extraction in chatbots.") und Core ("Rasa Core is a dialogue engine for building AI assistants."); NLU-Komponente kann auch unabhängig genutzt werden
+* in Python geschrieben, steht unter der Apache-2.0-Linzenz
+* Rasa Open Source kann on Premises oder in der Cloud (Amazon S3, Google Cloud Storage, Microsoft Azure Storage) gehostet werden
+* Rasa Open Source und Rasa X sind gratis verfügbar, "Rasa Enterprise" ist kostenpflichtig (bietet Analytics, Role-based access control, Multiple deployment environments, Single Sign-On, Service Level Agreements, Deployment and Installation Support und Expert Support)
 * ausführliche [Dokumentation](https://rasa.com/docs/), [YouTube-Anleitungen](https://www.youtube.com/channel/UCJ0V6493mLvqdiVwOKWBODQ) und [Community/Forum](https://forum.rasa.com/) verfügbar
 
 # Chat-Plattformen (= Kanäle/Channels, wo Bots operieren)
