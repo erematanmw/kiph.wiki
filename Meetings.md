@@ -5,11 +5,10 @@ Uni Graz, ZDLL-Büro
 
 ## 8. April 2020
 ~~10:00-16:00 Uhr~~ 10:00-12:00 Uhr  
-~~Präsenztreffen mit Videokonferenz-Option~~
+~~Präsenztreffen mit Videokonferenz-Option~~  
 ~~Uni Graz, ZDLL-Besprechungsraum (Liebiggasse 9, 2. Stock, linke Tür)~~  
-Videokonferenz mit Skype for Business, Link: https://meet.uni-graz.at/michael.raunig/YYRB81W7 
-Protokoll und Publikationen im gDrive Ordner: https://drive.google.com/drive/folders/17F9dJ5kjyRVBE5lS378bLJp8d9QsWWzz
-
+Videokonferenz mit Skype for Business: https://meet.uni-graz.at/michael.raunig/YYRB81W7  
+Protokoll und Publikationen im gDrive Ordner: https://drive.google.com/drive/folders/17F9dJ5kjyRVBE5lS378bLJp8d9QsWWzz  
 ### Agenda
 #### Teil 1
 * Vorstellung/Diskussion Bot-Lösungen (offener Workshop)
@@ -25,9 +24,9 @@ Protokoll und Publikationen im gDrive Ordner: https://drive.google.com/drive/fol
   * Idee: Raster erstellen wie z. B. [Brandhofer/Höfler: Antworteure](https://docs.google.com/spreadsheets/d/1BEohAPkXWeAlNOpOEbbdKzTMIF_ILX2mNPwJswbGGm0/edit#gid=0)?
 * Verwandte Projekte (Digitalisierungsausschreibung)
 
-## Juni 2020
-Datum und Zeit folgen
-Videokonferenz mit Skype for Business
+## 25. Juni 2020
+10:00-11:00 Uhr  
+Videokonferenz mit Skype for Business: https://meet.uni-graz.at/michael.raunig/H2LM21PC  
 ### Agenda
 * Zeitplan:
   * bis KW 29: Komplettierung Publikation
@@ -35,9 +34,9 @@ Videokonferenz mit Skype for Business
   * KW 31: Fertigstellung Wiki/Homepage
   * KW 31: Finalisierung + Publikation
 * Leitfaden:
-  * Feedback bisher
+  * Zwischenstand und Feedback
   * Besprechung der Teile "Einsatzszenarien" und "Ausblick"
-  * Formalia (Lizenz (auch Wiki!), Autorschaft etc.)
+  * Formalia: Lizenz (auch Wiki), Namensnennung etc.
 * Optionen fürs Abschlusstreffen
 
 ## Juli 2020: Abschlusstreffen
