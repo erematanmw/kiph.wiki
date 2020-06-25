@@ -8,7 +8,7 @@ Uni Graz, ZDLL-Büro
 ~~Präsenztreffen mit Videokonferenz-Option~~  
 ~~Uni Graz, ZDLL-Besprechungsraum (Liebiggasse 9, 2. Stock, linke Tür)~~  
 Videokonferenz mit Skype for Business: https://meet.uni-graz.at/michael.raunig/YYRB81W7  
-Protokoll und Publikationen im gDrive Ordner: https://drive.google.com/drive/folders/17F9dJ5kjyRVBE5lS378bLJp8d9QsWWzz  
+Protokoll und Publikationen im GDrive-Ordner https://drive.google.com/drive/folders/17F9dJ5kjyRVBE5lS378bLJp8d9QsWWzz  
 ### Agenda
 #### Teil 1
 * Vorstellung/Diskussion Bot-Lösungen (offener Workshop)
@@ -27,6 +27,7 @@ Protokoll und Publikationen im gDrive Ordner: https://drive.google.com/drive/fol
 ## 25. Juni 2020
 10:00-11:00 Uhr  
 Videokonferenz mit Skype for Business: https://meet.uni-graz.at/michael.raunig/H2LM21PC  
+Protokoll im GDrive-Ordner https://drive.google.com/drive/folders/17F9dJ5kjyRVBE5lS378bLJp8d9QsWWzz  
 ### Agenda
 * Zeitplan:
   * bis KW 29: Komplettierung Publikation
@@ -39,8 +40,12 @@ Videokonferenz mit Skype for Business: https://meet.uni-graz.at/michael.raunig/H
   * Formalia: Lizenz (auch Wiki), Namensnennung etc.
 * Optionen fürs Abschlusstreffen
 
-## Juli 2020: Abschlusstreffen
+## 1. September 2020: Abschlusstreffen
+11:00-14:00  
+Ort wird bekanntgegeben (Grazer Lokalität)  
 ### Agenda
 * Dissemination
 * Konzeption möglicher Weiterbildungsformate
 * Planung des weiteren Vorgehens und der künftigen Perspektiven des Projekts
+  *  fnma Projekteinreichungen sind bis 14. September 2020 möglich
+* Erfahrungsaustausch
