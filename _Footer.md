@@ -1,1 +1,2 @@
-KIPH - Künstliche Interaktionspartner an Hochschulen 
+![https://creativecommons.org/licenses/by/4.0/](https://licensebuttons.net/l/by/4.0/88x31.png)  
+Dieses Dokument der Arbeitsgruppe "KIPH - Künstliche Interaktionspartner an Hochschulen" ist lizenziert unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
