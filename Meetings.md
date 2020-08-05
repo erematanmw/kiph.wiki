@@ -48,4 +48,8 @@ Ort wird bekanntgegeben (Grazer Lokalität)
 * Konzeption möglicher Weiterbildungsformate
 * Planung des weiteren Vorgehens und der künftigen Perspektiven des Projekts
   *  fnma Projekteinreichungen sind bis 14. September 2020 möglich
+* Zukunft der Plattformen
+  * Slack-Channel (auflösen?)
+  * Github (read-only?)
+  * Google Drive
 * Erfahrungsaustausch
