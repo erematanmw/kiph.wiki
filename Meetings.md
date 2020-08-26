@@ -42,14 +42,15 @@ Protokoll im GDrive-Ordner https://drive.google.com/drive/folders/17F9dJ5kjyRVBE
 
 ## 1. September 2020: Abschlusstreffen
 11:00-14:00  
-Ort wird bekanntgegeben (Grazer Lokalität)  
+Ort wird per Mail bekanntgegeben (Grazer Lokalität)  
 ### Agenda
+* Zwischenstand/Projektabschluss
 * Dissemination
 * Konzeption möglicher Weiterbildungsformate
 * Planung des weiteren Vorgehens und der künftigen Perspektiven des Projekts
-  *  fnma Projekteinreichungen sind bis 14. September 2020 möglich
+  *  fnma Projekteinreichungen bis 14. September 2020 möglich
 * Zukunft der Plattformen
   * Slack-Channel (auflösen?)
   * Github (read-only?)
-  * Google Drive
+  * Google-Drive-Ordner (?)
 * Erfahrungsaustausch
