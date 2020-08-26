@@ -9,4 +9,5 @@
 ## Treffen
 * Kick-Off: 18. November 2019
 * [Meeting: 8. April 2020](https://github.com/erematanmw/kiph/wiki/Meetings#aprilmai-2020)
-* Abschlusstreffen und Präsentation der Ergebnisse: Juli 2020
+* [Meeting: 25. Juni 2020](https://github.com/erematanmw/kiph/wiki/Meetings#25-juni-2020)
+* [Abschlusstreffen und Präsentation der Ergebnisse: 7. September 2020](https://github.com/erematanmw/kiph/wiki/Meetings#1-september-2020-abschlusstreffen)
